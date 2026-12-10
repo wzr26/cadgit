@@ -64,7 +64,7 @@ docker compose --profile app up -d --build
 
 Mở `http://localhost:3400`, tự đăng ký tài khoản. Mail xác thực xem ở `http://localhost:8025` (Mailpit). Không dùng Cách A và Cách B cùng lúc (cùng cổng 3400): tắt Cách B bằng `docker compose --profile app stop app`.
 
-The map-first read-only viewer is available at `http://localhost:3100`; enter an owner and repository, or open a direct link such as `http://localhost:3100/viewer/mo-than-a/du-an`. Public repositories can be viewed without signing in; private repositories still require read access. The viewer and repository Drawing page support rasterized drawing display, vector display, MVT vector tiles when georeferencing is configured, layer visibility, and per-layer color overrides. The legacy WebGIS service-status panel is intentionally omitted.
+The map-first read-only viewer is available at `http://localhost:3100`; enter an owner and repository, or open a direct link such as `http://localhost:3100/viewer/mo-than-a/du-an`. Public repositories can be viewed without signing in; private repositories still require read access. The viewer and repository Drawing page support server-rendered transparent PNG raster tiles and MVT vector tiles, plus layer visibility and per-layer color overrides. Both tile modes require repository georeferencing. The legacy WebGIS service-status panel is intentionally omitted.
 
 ## 4. Cài plugin AutoCAD
 

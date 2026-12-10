@@ -30,6 +30,8 @@ import { compareRefs } from './compare.js';
 import { objectHistory } from './history.js';
 import { resolveRef } from './resolveRef.js';
 import { snapshotOf } from './snapshotCache.js';
+import { encodePng } from './png.js';
+import { rasterizeFeatures } from './rasterize.js';
 
 const commitsQuerySchema = z.object({
   ref: z.string().optional(),
@@ -67,6 +69,59 @@ const feedQuerySchema = z.object({
 /** Tạo router API đọc. */
 export function readRoutes(pool: Pool, options: RouteOptions): Router {
   const router = Router();
+
+  // Transparent PNG raster tiles for the CAD overlay (rendered from the selected ref).
+  router.get(
+    '/repos/:owner/:repo/raster/:z/:x/:y.png',
+    authenticateOptional(pool),
+    anonymousRateLimit(options.anonRateLimitPerMinute),
+    repoAccess(pool, 'read'),
+    async (req: RepoRequest, res: Response) => {
+      const repo = req.repo;
+      if (repo === undefined) throw new ApiError(404, 'not_found', 'Repository not found.');
+      if (repo.georef === null) throw new ApiError(409, 'georef_missing', 'Set a projected georeference to use raster tiles.');
+      const z = Number(req.params.z), x = Number(req.params.x), y = Number(String(req.params.y).replace(/\.png$/, ''));
+      if (![z, x, y].every(Number.isInteger) || z < 0 || z > 22 || x < 0 || y < 0 || x >= 2 ** z || y >= 2 ** z) {
+        throw new ApiError(422, 'validation_failed', 'Invalid XYZ tile coordinates.');
+      }
+      const ref = typeof req.query.ref === 'string' ? req.query.ref : undefined;
+      const resolved = await resolveRef(pool, repo.id, ref, repo.defaultBranch);
+      const snapshot = await snapshotOf(pool, repo.id, resolved.tree);
+      const entries = Object.entries(snapshot.objects);
+      const colorsRaw = typeof req.query.colors === 'string' ? req.query.colors : '{}';
+      let colors: Record<string, string> = {};
+      try {
+        const parsed: unknown = JSON.parse(colorsRaw);
+        if (typeof parsed === 'object' && parsed !== null && !Array.isArray(parsed)) {
+          colors = Object.fromEntries(Object.entries(parsed).filter((entry): entry is [string, string] => typeof entry[1] === 'string' && /^#[0-9a-f]{6}$/i.test(entry[1])).slice(0, 100));
+        }
+      } catch { /* Invalid optional style input falls back to the default color. */ }
+
+      const world = 20037508.342789244;
+      const span = world * 2 / (2 ** z);
+      const bounds = {minX: -world + x * span, minY: world - (y + 1) * span, maxX: -world + (x + 1) * span, maxY: world - y * span};
+      let featuresForTile: {layer: string; geometry: {type?: string; coordinates?: unknown; geometries?: never[]}}[] = [];
+      if (entries.length > 0) {
+        const g = repo.georef;
+        const radians = g.rotationDeg * Math.PI / 180;
+        const geom3857 = `ST_Transform(ST_SetSRID(ST_Translate(ST_Scale(ST_Rotate(bg.geom, ${radians}), ${g.scale}, ${g.scale}), ${g.originX}, ${g.originY}), ${g.epsg}), 3857)`;
+        const query = await pool.query<{layer: string; geojson: string | null}>(
+          `SELECT active.layer, ST_AsGeoJSON(ST_Intersection(world.geom, bounds.geom), 6) AS geojson
+             FROM unnest($1::text[], $2::text[], $3::text[]) AS active(oid, blob, layer)
+             JOIN blob_geom bg ON bg.repo_id = $4 AND bg.hash = active.blob
+             CROSS JOIN ST_TileEnvelope($5, $6, $7) AS bounds(geom)
+             CROSS JOIN LATERAL (SELECT ${geom3857} AS geom) AS world
+            WHERE world.geom && bounds.geom AND ST_Intersects(world.geom, bounds.geom)`,
+          [entries.map(([oid]) => oid), entries.map(([, object]) => object.blob), entries.map(([, object]) => object.layer), repo.id, z, x, y],
+        );
+        featuresForTile = query.rows.flatMap(row => row.geojson === null ? [] : [{layer: row.layer, geometry: JSON.parse(row.geojson) as {type?: string; coordinates?: unknown; geometries?: never[]}}]);
+      }
+      const png = encodePng(256, 256, rasterizeFeatures(featuresForTile, colors, bounds));
+      res.setHeader('Content-Type', 'image/png');
+      res.setHeader('Cache-Control', 'private, max-age=30');
+      res.send(png);
+    },
+  );
 
   // MVT tiles for the standalone WebGIS and the repository drawing map.
   router.get(

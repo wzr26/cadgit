@@ -12,8 +12,10 @@ import type {Geometry} from 'ol/geom';
 import VectorLayer from 'ol/layer/Vector';
 import VectorImageLayer from 'ol/layer/VectorImage';
 import VectorTileLayer from 'ol/layer/VectorTile';
+import TileLayer from 'ol/layer/Tile';
 import VectorSource from 'ol/source/Vector';
 import VectorTileSource from 'ol/source/VectorTile';
+import XYZ from 'ol/source/XYZ';
 
 import type {DisplayFeature, LayerSummary} from '../api/client';
 import {FIT_MAX_ZOOM, MODEL_PROJECTION, fitTargetOf, mergeExtents, toOlExtent} from '../lib/modelProjection';
@@ -157,6 +159,7 @@ export function MapView({
   displayMode = 'vector',
   colorOverrides = {},
   mvtUrl,
+  rasterUrl,
 }: {
   layers: LayerSummary[];
   features: DisplayFeature[];
@@ -181,6 +184,7 @@ export function MapView({
   displayMode?: 'vector' | 'raster' | 'vector-tile';
   colorOverrides?: Readonly<Record<string, string>>;
   mvtUrl?: string;
+  rasterUrl?: string;
 }) {
   const useBasemap = basemapOn === true && georef !== null && georef !== undefined;
   const lastBasemapRef = useRef(false);
@@ -432,7 +436,7 @@ export function MapView({
       const source = new VectorSource({features: read});
       const vectorOptions = {
         source,
-        visible: visible.has(layer.key) && displayMode !== 'vector-tile',
+        visible: visible.has(layer.key) && displayMode !== 'vector-tile' && !(displayMode === 'raster' && rasterUrl !== undefined),
         style: (feature: FeatureLike) => {
           const props = feature.getProperties() as Record<string, unknown>;
           const key = typeof props.layer === 'string' ? props.layer : '';
@@ -476,6 +480,11 @@ export function MapView({
         });
       }
     }
+    if (displayMode === 'raster' && rasterUrl !== undefined) {
+      const raster = new TileLayer({source: new XYZ({url: rasterUrl, maxZoom: 22, transition: 0})});
+      raster.set('cadgitRasterTileLayer', true);
+      map.addLayer(raster);
+    }
     if (displayMode === 'vector-tile' && mvtUrl !== undefined) {
       const tiles = new VectorTileLayer({
         source: new VectorTileSource({format: new MVT(), url: mvtUrl}),
@@ -511,7 +520,7 @@ export function MapView({
     drawHighlights();
     // Cố ý không phụ thuộc `visible`/`selectedOid`/`hoveredOid`/`dark`: các
     // thay đổi đó chỉ cập nhật lớp phủ/style, không nạp lại feature.
-  }, [byLayer, layers, mapRef, useBasemap, displayMode, mvtUrl]);
+  }, [byLayer, layers, mapRef, useBasemap, displayMode, mvtUrl, rasterUrl]);
 
   // Bật/tắt layer, đổi sáng/tối: vẽ lại toàn bộ style của layer.
   // Đổi sáng/tối thì tính lại màu (CSS var của theme đã khác).

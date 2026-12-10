@@ -84,7 +84,7 @@ export function DrawingTab({
   const [focus, setFocus] = useState<{oid: string; signal: number} | null>(null);
   const [layerFilter, setLayerFilter] = useState('');
   const [fitKey, setFitKey] = useState(0);
-  const [displayMode, setDisplayMode] = useState<'vector' | 'raster' | 'vector-tile'>('vector');
+  const [displayMode, setDisplayMode] = useState<'raster' | 'vector-tile'>('raster');
   const [styleLayer, setStyleLayer] = useState('');
   const [colorOverrides, setColorOverrides] = useState<Record<string, string>>({});
 
@@ -124,7 +124,7 @@ export function DrawingTab({
 
   const activeBasemap = basemapOn && georef !== null && wgsFeatures !== null;
   useEffect(() => {
-    if (!activeBasemap && displayMode === 'vector-tile') setDisplayMode('vector');
+    if (!activeBasemap && displayMode === 'vector-tile') setDisplayMode('raster');
   }, [activeBasemap, displayMode]);
   const layers = useMemo(() => layersQuery.data ?? [], [layersQuery.data]);
   const features = useMemo(
@@ -396,8 +396,7 @@ export function DrawingTab({
                 <label style={{display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 12}}>
                   Render
                   <select value={displayMode} onChange={event => setDisplayMode(event.target.value as typeof displayMode)}>
-                    <option value="vector">Vector</option>
-                    <option value="raster">Raster</option>
+                    <option value="raster" disabled={georef === null || !activeBasemap}>Raster tiles (PNG)</option>
                     <option value="vector-tile" disabled={georef === null || !activeBasemap}>Vector tiles</option>
                   </select>
                 </label>
@@ -453,6 +452,7 @@ export function DrawingTab({
                     displayMode={displayMode}
                     colorOverrides={colorOverrides}
                     mvtUrl={activeBasemap ? `/api/v1/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo.name)}/tiles/{z}/{x}/{y}.mvt?ref=${encodeURIComponent(resolvedBranch)}` : undefined}
+                    rasterUrl={activeBasemap ? `/api/v1/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo.name)}/raster/{z}/{x}/{y}.png?ref=${encodeURIComponent(resolvedBranch)}&colors=${encodeURIComponent(JSON.stringify(colorOverrides))}` : undefined}
                   />
                 )}
                 <Box

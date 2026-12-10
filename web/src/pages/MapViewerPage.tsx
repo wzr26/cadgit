@@ -49,12 +49,12 @@ export function MapViewerPage() {
   const [enabledLayers, setEnabledLayers] = useState<Set<string> | null>(null);
   const visible = useMemo(() => enabledLayers ?? new Set(layers.map(layer => layer.key)), [enabledLayers, layers]);
   const mapRef = useRef<OlMap | null>(null);
-  const [mode, setMode] = useState<'vector' | 'raster' | 'vector-tile'>('vector');
+  const [mode, setMode] = useState<'raster' | 'vector-tile'>(() => basemapOn ? 'vector-tile' : 'raster');
   const [colors, setColors] = useState<Record<string, string>>({});
   const [fit, setFit] = useState(0);
 
   useEffect(() => {
-    if (mode === 'vector-tile' && !basemapOn) setMode('vector');
+    if (mode === 'vector-tile' && !basemapOn) setMode('raster');
   }, [mode, basemapOn]);
   useEffect(() => setEnabledLayers(null), [owner, repoName, ref]);
 
@@ -79,7 +79,7 @@ export function MapViewerPage() {
           {branches.map(branch => <option key={branch.name} value={branch.name}>{branch.name}</option>)}
         </select></label>
         <label>Rendering <select value={mode} onChange={event => setMode(event.target.value as typeof mode)}>
-          <option value="vector">Vector</option><option value="raster">Raster</option>
+          <option value="raster" disabled={!basemapOn}>Raster tiles (PNG)</option>
           <option value="vector-tile" disabled={!basemapOn}>Vector tiles</option>
         </select></label>
         {basemapOn ? <Text sx={{color: 'fg.muted'}}>OpenStreetMap basemap enabled</Text> : <Text sx={{color: 'fg.muted'}}>Set repository georeferencing to enable map tiles.</Text>}
@@ -88,7 +88,7 @@ export function MapViewerPage() {
       <Box sx={{display: 'grid', gridTemplateColumns: ['1fr', '1fr', 'minmax(0, 1fr) 280px'], gap: 3}}>
         <Box>
           {featuresQuery.isError || (basemapOn && wgsQuery.isError) ? <ErrorState message="Could not load map features." onRetry={() => {void featuresQuery.refetch(); void wgsQuery.refetch();}} /> :
-            <MapView layers={layers} features={features} visible={visible} selectedOid={null} hoveredOid={null} dark={false} onSelect={() => undefined} onHover={() => undefined} mapRef={mapRef} fitSignal={fit} basemapOn={basemapOn} georef={georef} displayMode={mode} colorOverrides={colors} mvtUrl={tileUrl} />}
+            <MapView layers={layers} features={features} visible={visible} selectedOid={null} hoveredOid={null} dark={false} onSelect={() => undefined} onHover={() => undefined} mapRef={mapRef} fitSignal={fit} basemapOn={basemapOn} georef={georef} displayMode={mode} colorOverrides={colors} mvtUrl={tileUrl} rasterUrl={basemapOn ? `/api/v1/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repoName)}/raster/{z}/{x}/{y}.png?ref=${encodeURIComponent(ref)}&colors=${encodeURIComponent(JSON.stringify(colors))}` : undefined} />}
           <Text sx={{fontSize: 0, color: 'fg.muted', mt: 2}}>© OpenStreetMap contributors · Read-only view</Text>
         </Box>
         <Box sx={{border: 1, borderColor: 'border.default', borderRadius: 2, p: 3}}>
