@@ -1,0 +1,61 @@
+{
+  "bbox": {
+    "south": 21.0,
+    "west": 105.84,
+    "north": 21.01,
+    "east": 105.852
+  },
+  "fetched_at": "2026-10-28T13:21:43Z",
+  "user_agent": "cadgit-osm-fetch/1.0",
+  "snapshots": [
+    {
+      "date": "2020-06-01",
+      "file": "hust-2020.json",
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "query": "[out:json][timeout:180][date:\"2020-06-01T00:00:00Z\"];\n(\n  way[\"building\"](21.0,105.84,21.01,105.852);\n  way[\"highway\"](21.0,105.84,21.01,105.852);\n);\nout geom;\n",
+      "fetched_at": "2026-10-28T13:21:43Z",
+      "counts": {
+        "building": 90,
+        "highway": 317,
+        "other": 0
+      },
+      "total_ways": 407,
+      "bytes": 204304,
+      "sha256": "d1756fb34fab6aff9a34cef114ac9b9a779e0401dccd23840ad5c8be55e6194c"
+    },
+    {
+      "date": "2023-06-01",
+      "file": "hust-2023.json",
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "query": "[out:json][timeout:180][date:\"2023-06-01T00:00:00Z\"];\n(\n  way[\"building\"](21.0,105.84,21.01,105.852);\n  way[\"highway\"](21.0,105.84,21.01,105.852);\n);\nout geom;\n",
+      "fetched_at": "2026-10-28T13:21:43Z",
+      "counts": {
+        "building": 280,
+        "highway": 541,
+        "other": 0
+      },
+      "total_ways": 821,
+      "bytes": 477457,
+      "sha256": "94e6c88668e175909814b95397a932b64cb98b94b987c20394a0f1ef65346cad"
+    },
+    {
+      "date": "2025-06-01",
+      "file": "hust-2025.json",
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "query": "[out:json][timeout:180][date:\"2025-06-01T00:00:00Z\"];\n(\n  way[\"building\"](21.0,105.84,21.01,105.852);\n  way[\"highway\"](21.0,105.84,21.01,105.852);\n);\nout geom;\n",
+      "fetched_at": "2026-10-28T13:21:43Z",
+      "counts": {
+        "building": 1363,
+        "highway": 779,
+        "other": 0
+      },
+      "total_ways": 2142,
+      "bytes": 1142958,
+      "sha256": "c91669f3db87394b7eabf6b7eacca0738c3f603fc58ca25ca76b9d48b9c33e13"
+    }
+  ],
+  "endpoints_tried": [
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter"
+  ]
+}

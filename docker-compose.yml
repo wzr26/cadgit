@@ -1,0 +1,65 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5437}:5432"
+    environment:
+      POSTGRES_USER: "${POSTGRES_USER:-cadgit}"
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?đặt POSTGRES_PASSWORD trong .env}"
+      POSTGRES_DB: "${POSTGRES_DB:-cadgit}"
+    volumes:
+      - cadgit_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - pg_isready -U "${POSTGRES_USER:-cadgit}" -d "${POSTGRES_DB:-cadgit}"
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+
+  # Mail thật cho dev/test (D35, P3-11): SMTP giả ở cổng 1025, giao diện xem ở 8025.
+  mailpit:
+    image: axllent/mailpit:v1.32.0
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:1025:1025"
+      - "127.0.0.1:8025:8025"
+
+  # Server + web trong một image, build từ mã nguồn (Dockerfile).
+  # Chạy: docker compose --profile app up -d --build  →  http://localhost:3400
+  app:
+    profiles: ["app"]
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+      mailpit:
+        condition: service_started
+    ports:
+      - "127.0.0.1:3400:3400"
+      # Dedicated map-first viewer (same read-only viewer route, separate local port).
+      - "127.0.0.1:3100:3400"
+    environment:
+      NODE_ENV: production
+      PORT: "3400"
+      DB_HOST: db
+      DB_PORT: "5432"
+      DB_USER: "${POSTGRES_USER:-cadgit}"
+      DB_PASSWORD: "${POSTGRES_PASSWORD:?đặt POSTGRES_PASSWORD trong .env}"
+      DB_NAME: "${POSTGRES_DB:-cadgit}"
+      SESSION_SECRET: "${SESSION_SECRET:?đặt SESSION_SECRET (ít nhất 32 ký tự) trong .env}"
+      CORS_ORIGIN: "http://localhost:3400"
+      PUBLIC_URL: "http://localhost:3400"
+      SIGNUP_MODE: open
+      TERMS_VERSION: "1"
+      SMTP_HOST: mailpit
+      SMTP_PORT: "1025"
+      SMTP_SECURE: "false"
+      MAIL_FROM: cadgit@localhost
+
+volumes:
+  cadgit_pgdata:
+    name: cadgit_pgdata

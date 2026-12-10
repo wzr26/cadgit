@@ -1,0 +1,1362 @@
+[
+  {
+    "name": "fuzz-reject-null-000",
+    "in": {
+      "type": "Line",
+      "geom": {
+        "start": [
+          null,
+          0,
+          0
+        ],
+        "end": [
+          1,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-null-001",
+    "in": {
+      "type": "Line",
+      "geom": {
+        "start": [
+          null,
+          0,
+          0
+        ],
+        "end": [
+          1,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-null-002",
+    "in": {
+      "type": "Line",
+      "geom": {
+        "start": [
+          null,
+          0,
+          0
+        ],
+        "end": [
+          1,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-null-003",
+    "in": {
+      "type": "Line",
+      "geom": {
+        "start": [
+          null,
+          0,
+          0
+        ],
+        "end": [
+          1,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-null-004",
+    "in": {
+      "type": "Line",
+      "geom": {
+        "start": [
+          null,
+          0,
+          0
+        ],
+        "end": [
+          1,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-null-005",
+    "in": {
+      "type": "Circle",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "radius": null
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-null-006",
+    "in": {
+      "type": "Circle",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "radius": null
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-null-007",
+    "in": {
+      "type": "Circle",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "radius": null
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-null-008",
+    "in": {
+      "type": "Circle",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "radius": null
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-null-009",
+    "in": {
+      "type": "Circle",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "radius": null
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-null-010",
+    "in": "{\"a\":null}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-null-011",
+    "in": "{\"a\":null}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-null-012",
+    "in": "{\"a\":null}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-null-013",
+    "in": "{\"geom\":null,\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-null-014",
+    "in": "{\"geom\":null,\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-range-015",
+    "in": {
+      "type": "Line",
+      "geom": {
+        "start": [
+          9007199254740992,
+          0,
+          0
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "number_out_of_range"
+  },
+  {
+    "name": "fuzz-reject-range-016",
+    "in": {
+      "type": "Line",
+      "geom": {
+        "start": [
+          -9007199254740992,
+          0,
+          0
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "number_out_of_range"
+  },
+  {
+    "name": "fuzz-reject-range-017",
+    "in": {
+      "type": "Point",
+      "geom": {
+        "position": [
+          12345678901234567000,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "number_out_of_range"
+  },
+  {
+    "name": "fuzz-reject-range-018",
+    "in": {
+      "type": "Circle",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "radius": 1e+30
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "number_out_of_range"
+  },
+  {
+    "name": "fuzz-reject-range-019",
+    "in": {
+      "type": "Circle",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "radius": -1e+30
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "number_out_of_range"
+  },
+  {
+    "name": "fuzz-reject-range-020",
+    "in": {
+      "type": "Line",
+      "geom": {
+        "start": [
+          673867726329381.1,
+          0,
+          0
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "number_out_of_range"
+  },
+  {
+    "name": "fuzz-reject-range-021",
+    "in": {
+      "type": "Line",
+      "geom": {
+        "start": [
+          -658544564979597.9,
+          0,
+          0
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "number_out_of_range"
+  },
+  {
+    "name": "fuzz-reject-range-022",
+    "in": {
+      "type": "Line",
+      "geom": {
+        "start": [
+          892856319861495.9,
+          0,
+          0
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "number_out_of_range"
+  },
+  {
+    "name": "fuzz-reject-range-023",
+    "in": {
+      "type": "Line",
+      "geom": {
+        "start": [
+          -119740628923797.05,
+          0,
+          0
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "number_out_of_range"
+  },
+  {
+    "name": "fuzz-reject-range-024",
+    "in": {
+      "type": "Line",
+      "geom": {
+        "start": [
+          387833093207182.8,
+          0,
+          0
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "number_out_of_range"
+  },
+  {
+    "name": "fuzz-reject-range-025",
+    "in": "{\"a\":9007199254740993}",
+    "error": "number_out_of_range"
+  },
+  {
+    "name": "fuzz-reject-range-026",
+    "in": "{\"a\":123456789012345678901234567890}",
+    "error": "number_out_of_range"
+  },
+  {
+    "name": "fuzz-reject-range-027",
+    "in": "{\"a\":9007199254740993}",
+    "error": "number_out_of_range"
+  },
+  {
+    "name": "fuzz-reject-range-028",
+    "in": "{\"a\":123456789012345678901234567890}",
+    "error": "number_out_of_range"
+  },
+  {
+    "name": "fuzz-reject-range-029",
+    "in": "{\"a\":9007199254740993}",
+    "error": "number_out_of_range"
+  },
+  {
+    "name": "fuzz-reject-surrogate-030",
+    "in": "{\"a\":\"\\ud800\"}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-surrogate-031",
+    "in": "{\"a\":\"\\udc00\"}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-surrogate-032",
+    "in": "{\"a\":\"a\\ud800b\"}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-surrogate-033",
+    "in": "{\"a\":\"x\\udc00y\"}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-surrogate-034",
+    "in": "{\"a\":\"\\ud800\\ud800\"}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-surrogate-035",
+    "in": "{\"a\":\"ab\\udc00\"}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-surrogate-036",
+    "in": "{\"text\":\"\\ud800x\"}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-surrogate-037",
+    "in": "{\"text\":\"y\\udc00\"}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-surrogate-038",
+    "in": "{\"text\":\"\\ud800\\ud800\"}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-surrogate-039",
+    "in": "{\"nested\":{\"deep\":\"\\ud800\"}}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-missing-040",
+    "in": {
+      "geom": {
+        "start": [
+          0,
+          0,
+          0
+        ],
+        "end": [
+          1,
+          1,
+          1
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-missing-041",
+    "in": {
+      "type": "Line",
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-missing-042",
+    "in": {
+      "type": "Line",
+      "geom": {
+        "start": [
+          0,
+          0,
+          0
+        ],
+        "end": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-missing-043",
+    "in": {
+      "type": "Line",
+      "geom": {
+        "start": [
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-missing-044",
+    "in": {
+      "type": "Circle",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-missing-045",
+    "in": {
+      "type": "Point",
+      "geom": {},
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-missing-046",
+    "in": {
+      "type": "Text",
+      "geom": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "height": 1,
+        "rotation": 0,
+        "style": "standard"
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-missing-047",
+    "in": {
+      "type": "MText",
+      "geom": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "height": 1,
+        "rotation": 0,
+        "contents": "x"
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-missing-048",
+    "in": {
+      "type": "Arc",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "radius": 1,
+        "startAngle": 0
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-missing-049",
+    "in": {
+      "type": "Ellipse",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "majorAxis": [
+          1,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-missing-050",
+    "in": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":0}",
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-missing-051",
+    "in": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":2}",
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-missing-052",
+    "in": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":3}",
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-missing-053",
+    "in": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":4}",
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-missing-054",
+    "in": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":9}",
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-missing-055",
+    "in": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-missing-056",
+    "in": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"v\":1}",
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-missing-057",
+    "in": "{\"geom\":{\"position\":[0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-missing-058",
+    "in": "{\"geom\":{},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-059",
+    "in": {
+      "type": "Circle",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "radius": 0
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-060",
+    "in": {
+      "type": "Circle",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "radius": -1
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-061",
+    "in": {
+      "type": "Circle",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "radius": -0.5
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-062",
+    "in": {
+      "type": "Ellipse",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "majorAxis": [
+          1,
+          0,
+          0
+        ],
+        "radiusRatio": 0,
+        "closed": true
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-063",
+    "in": {
+      "type": "Ellipse",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "majorAxis": [
+          1,
+          0,
+          0
+        ],
+        "radiusRatio": -0.5,
+        "closed": true
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-064",
+    "in": {
+      "type": "Ellipse",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "majorAxis": [
+          1,
+          0,
+          0
+        ],
+        "radiusRatio": 1.000000001,
+        "closed": true
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-065",
+    "in": {
+      "type": "Ellipse",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "majorAxis": [
+          1,
+          0,
+          0
+        ],
+        "radiusRatio": 2,
+        "closed": true
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-066",
+    "in": {
+      "type": "MText",
+      "geom": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "height": 1,
+        "rotation": 0,
+        "contents": "x",
+        "style": "s",
+        "attachment": 0
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-067",
+    "in": {
+      "type": "MText",
+      "geom": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "height": 1,
+        "rotation": 0,
+        "contents": "x",
+        "style": "s",
+        "attachment": 10
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-068",
+    "in": {
+      "type": "MText",
+      "geom": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "height": 1,
+        "rotation": 0,
+        "contents": "x",
+        "style": "s",
+        "attachment": -1
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-069",
+    "in": {
+      "type": "Point",
+      "geom": {
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "purple",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-070",
+    "in": {
+      "type": "Point",
+      "geom": {
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "aci:0",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-071",
+    "in": {
+      "type": "Point",
+      "geom": {
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "aci:256",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-072",
+    "in": {
+      "type": "Point",
+      "geom": {
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "rgb:256,0,0",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-073",
+    "in": {
+      "type": "Point",
+      "geom": {
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "rgb:1,2",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-074",
+    "in": {
+      "type": "Point",
+      "geom": {
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "RED",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-075",
+    "in": {
+      "type": "Point",
+      "geom": {
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "lw:212"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-076",
+    "in": {
+      "type": "Point",
+      "geom": {
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "lw:-1"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-077",
+    "in": {
+      "type": "Point",
+      "geom": {
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "10mm"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-078",
+    "in": {
+      "type": "Hatch",
+      "geom": {},
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-079",
+    "in": {
+      "type": "Point",
+      "geom": {
+        "position": [
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-080",
+    "in": {
+      "type": "Text",
+      "geom": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "height": 1,
+        "rotation": 0,
+        "contents": "x",
+        "style": "a\u0007b"
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-081",
+    "in": {
+      "type": "Text",
+      "geom": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "height": 1,
+        "rotation": 0,
+        "contents": "x",
+        "style": "standard",
+        "hAlign": 1
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-082",
+    "in": "{\"geom\":{\"center\":[0,0,0],\"normal\":[0,0,1000000000],\"radius\":1000000},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Circle\",\"v\":1}",
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-083",
+    "in": "{\"geom\":{\"elevation\":0,\"vertices\":[[0,0,0]]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Polyline2d\",\"v\":1}",
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-084",
+    "in": "{\"geom\":{\"closed\":false,\"vertices\":[[0,0,0,0,0]]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"LWPolyline\",\"v\":1}",
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-domain-085",
+    "in": "{\"geom\":{\"color\":\"bylayer\"},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-noncanonical-086",
+    "in": "{khong phai JSON",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-noncanonical-087",
+    "in": "{\"a\": 1}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-noncanonical-088",
+    "in": "{\"a\":-0}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-noncanonical-089",
+    "in": "{\"a\":1.5}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-noncanonical-090",
+    "in": "{\"a\":null}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-noncanonical-091",
+    "in": "{\"a\":1,\"a\":2}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-noncanonical-092",
+    "in": "{\"a\":\"\\/\"}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-noncanonical-093",
+    "in": "  {\"a\":1}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-noncanonical-094",
+    "in": "{\"a\":1} ",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-noncanonical-095",
+    "in": "",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-noncanonical-096",
+    "in": "null",
+    "error": "not_canonical"
+  },
+  {
+    "name": "fuzz-reject-noncanonical-097",
+    "in": "[1,2]",
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-noncanonical-098",
+    "in": "\"str\"",
+    "error": "bad_object"
+  },
+  {
+    "name": "fuzz-reject-noncanonical-099",
+    "in": "{\"a\":\"\\ud800\"}",
+    "error": "not_canonical"
+  }
+]

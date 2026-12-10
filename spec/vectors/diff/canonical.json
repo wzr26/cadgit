@@ -1,0 +1,1154 @@
+[
+  {
+    "name": "no-change",
+    "from": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "to": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "changes": [],
+    "layerChanges": []
+  },
+  {
+    "name": "add-object",
+    "from": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "to": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        },
+        "cf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "128a59f94e8d14c46688cae21174d7688ed37a58cbcecaddcfe1efecc5514b66"
+        }
+      }
+    },
+    "changes": [
+      {
+        "oid": "cf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+        "change": "add",
+        "oldLayer": null,
+        "newLayer": "A",
+        "oldBlob": null,
+        "newBlob": "128a59f94e8d14c46688cae21174d7688ed37a58cbcecaddcfe1efecc5514b66"
+      }
+    ],
+    "layerChanges": []
+  },
+  {
+    "name": "delete-object",
+    "from": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "to": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        }
+      }
+    },
+    "changes": [
+      {
+        "oid": "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+        "change": "delete",
+        "oldLayer": "A",
+        "newLayer": null,
+        "oldBlob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b",
+        "newBlob": null
+      }
+    ],
+    "layerChanges": []
+  },
+  {
+    "name": "modify-object",
+    "from": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "to": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "128a59f94e8d14c46688cae21174d7688ed37a58cbcecaddcfe1efecc5514b66"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "changes": [
+      {
+        "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+        "change": "modify",
+        "oldLayer": "A",
+        "newLayer": "A",
+        "oldBlob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51",
+        "newBlob": "128a59f94e8d14c46688cae21174d7688ed37a58cbcecaddcfe1efecc5514b66"
+      }
+    ],
+    "layerChanges": []
+  },
+  {
+    "name": "move-object",
+    "from": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "to": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "changes": [],
+    "layerChanges": []
+  },
+  {
+    "name": "move-object-giua-hai-layer",
+    "from": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "to": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "changes": [
+      {
+        "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+        "change": "move",
+        "oldLayer": "A",
+        "newLayer": "B",
+        "oldBlob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51",
+        "newBlob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+      }
+    ],
+    "layerChanges": [
+      {
+        "layer": "B",
+        "change": "add",
+        "old": null,
+        "new": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "name": "modify-kem-doi-layer",
+    "from": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "to": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "128a59f94e8d14c46688cae21174d7688ed37a58cbcecaddcfe1efecc5514b66"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "changes": [
+      {
+        "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+        "change": "modify",
+        "oldLayer": "A",
+        "newLayer": "B",
+        "oldBlob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51",
+        "newBlob": "128a59f94e8d14c46688cae21174d7688ed37a58cbcecaddcfe1efecc5514b66"
+      }
+    ],
+    "layerChanges": [
+      {
+        "layer": "B",
+        "change": "add",
+        "old": null,
+        "new": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "name": "add-layer",
+    "from": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "to": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "changes": [],
+    "layerChanges": [
+      {
+        "layer": "B",
+        "change": "add",
+        "old": null,
+        "new": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "name": "add-layer-va-object",
+    "from": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "to": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        },
+        "cf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "128a59f94e8d14c46688cae21174d7688ed37a58cbcecaddcfe1efecc5514b66"
+        }
+      }
+    },
+    "changes": [
+      {
+        "oid": "cf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+        "change": "add",
+        "oldLayer": null,
+        "newLayer": "B",
+        "oldBlob": null,
+        "newBlob": "128a59f94e8d14c46688cae21174d7688ed37a58cbcecaddcfe1efecc5514b66"
+      }
+    ],
+    "layerChanges": [
+      {
+        "layer": "B",
+        "change": "add",
+        "old": null,
+        "new": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "name": "modify-layer-props",
+    "from": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "to": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "rgb:255,128,0",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "changes": [],
+    "layerChanges": [
+      {
+        "layer": "A",
+        "change": "modify",
+        "old": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "new": {
+          "name": "A",
+          "props": {
+            "color": "rgb:255,128,0",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "name": "layer-doi-ten-nhung-cung-key",
+    "from": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "to": {
+      "layers": {
+        "A": {
+          "name": "a",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "changes": [],
+    "layerChanges": [
+      {
+        "layer": "A",
+        "change": "modify",
+        "old": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "new": {
+          "name": "a",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "name": "delete-layer",
+    "from": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "to": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        }
+      }
+    },
+    "changes": [
+      {
+        "oid": "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+        "change": "delete",
+        "oldLayer": "B",
+        "newLayer": null,
+        "oldBlob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b",
+        "newBlob": null
+      }
+    ],
+    "layerChanges": []
+  },
+  {
+    "name": "add-va-delete-cung-luc",
+    "from": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "to": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        },
+        "cf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "128a59f94e8d14c46688cae21174d7688ed37a58cbcecaddcfe1efecc5514b66"
+        }
+      }
+    },
+    "changes": [
+      {
+        "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+        "change": "delete",
+        "oldLayer": "A",
+        "newLayer": null,
+        "oldBlob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51",
+        "newBlob": null
+      },
+      {
+        "oid": "cf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+        "change": "add",
+        "oldLayer": null,
+        "newLayer": "A",
+        "oldBlob": null,
+        "newBlob": "128a59f94e8d14c46688cae21174d7688ed37a58cbcecaddcfe1efecc5514b66"
+      }
+    ],
+    "layerChanges": []
+  },
+  {
+    "name": "thay-doi-nhieu",
+    "from": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "to": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "rgb:255,128,0",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "128a59f94e8d14c46688cae21174d7688ed37a58cbcecaddcfe1efecc5514b66"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        },
+        "cf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        }
+      }
+    },
+    "changes": [
+      {
+        "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+        "change": "modify",
+        "oldLayer": "A",
+        "newLayer": "A",
+        "oldBlob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51",
+        "newBlob": "128a59f94e8d14c46688cae21174d7688ed37a58cbcecaddcfe1efecc5514b66"
+      },
+      {
+        "oid": "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+        "change": "move",
+        "oldLayer": "A",
+        "newLayer": "B",
+        "oldBlob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b",
+        "newBlob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+      },
+      {
+        "oid": "cf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+        "change": "add",
+        "oldLayer": null,
+        "newLayer": "B",
+        "oldBlob": null,
+        "newBlob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+      }
+    ],
+    "layerChanges": [
+      {
+        "layer": "A",
+        "change": "modify",
+        "old": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "new": {
+          "name": "A",
+          "props": {
+            "color": "rgb:255,128,0",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      {
+        "layer": "B",
+        "change": "add",
+        "old": null,
+        "new": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "name": "object-thuoc-layer-rong",
+    "from": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "to": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        }
+      }
+    },
+    "changes": [
+      {
+        "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+        "change": "add",
+        "oldLayer": null,
+        "newLayer": "A",
+        "oldBlob": null,
+        "newBlob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+      }
+    ],
+    "layerChanges": []
+  },
+  {
+    "name": "sua-toan-bo-object",
+    "from": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b"
+        }
+      }
+    },
+    "to": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "128a59f94e8d14c46688cae21174d7688ed37a58cbcecaddcfe1efecc5514b66"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        }
+      }
+    },
+    "changes": [
+      {
+        "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+        "change": "modify",
+        "oldLayer": "A",
+        "newLayer": "A",
+        "oldBlob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51",
+        "newBlob": "128a59f94e8d14c46688cae21174d7688ed37a58cbcecaddcfe1efecc5514b66"
+      },
+      {
+        "oid": "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+        "change": "modify",
+        "oldLayer": "A",
+        "newLayer": "A",
+        "oldBlob": "e98b6b3199250758aefccd5103832037fe60d51bc8c0f9f4e584991569ac611b",
+        "newBlob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+      }
+    ],
+    "layerChanges": []
+  },
+  {
+    "name": "tu-cay-rong",
+    "from": {
+      "layers": {},
+      "objects": {}
+    },
+    "to": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+        }
+      }
+    },
+    "changes": [
+      {
+        "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+        "change": "add",
+        "oldLayer": null,
+        "newLayer": "A",
+        "oldBlob": null,
+        "newBlob": "ba9bad7c8185c565e8d7fc05b7125d949d4b6f156ee0136c2cdb04aff9445d51"
+      }
+    ],
+    "layerChanges": [
+      {
+        "layer": "A",
+        "change": "add",
+        "old": null,
+        "new": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      }
+    ]
+  }
+]

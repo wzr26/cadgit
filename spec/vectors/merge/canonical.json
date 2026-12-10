@@ -1,0 +1,4339 @@
+[
+  {
+    "name": "add-add",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+        }
+      }
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+        }
+      }
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {
+          "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "A",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          }
+        }
+      },
+      "conflicts": [
+        {
+          "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+          "layer": null,
+          "kind": "add-add",
+          "base": null,
+          "ours": {
+            "layer": "A",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          "theirs": {
+            "layer": "A",
+            "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "delete-edit",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+        }
+      }
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {}
+      },
+      "conflicts": [
+        {
+          "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+          "layer": null,
+          "kind": "delete-edit",
+          "base": {
+            "layer": "A",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "ours": null,
+          "theirs": {
+            "layer": "A",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "edit-delete",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+        }
+      }
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {
+          "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "A",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          }
+        }
+      },
+      "conflicts": [
+        {
+          "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+          "layer": null,
+          "kind": "edit-delete",
+          "base": {
+            "layer": "A",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "ours": {
+            "layer": "A",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          "theirs": null
+        }
+      ]
+    }
+  },
+  {
+    "name": "edit-edit",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+        }
+      }
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+        }
+      }
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {
+          "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "A",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          }
+        }
+      },
+      "conflicts": [
+        {
+          "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+          "layer": null,
+          "kind": "edit-edit",
+          "base": {
+            "layer": "A",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "ours": {
+            "layer": "A",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          "theirs": {
+            "layer": "A",
+            "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "layer-layer",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "C",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {
+          "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "B",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        }
+      },
+      "conflicts": [
+        {
+          "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+          "layer": null,
+          "kind": "layer-layer",
+          "base": {
+            "layer": "A",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "ours": {
+            "layer": "B",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "theirs": {
+            "layer": "C",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "edit-edit-ca-hai-thanh-phan",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+        }
+      }
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "C",
+          "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+        }
+      }
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {
+          "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "B",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          }
+        }
+      },
+      "conflicts": [
+        {
+          "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+          "layer": null,
+          "kind": "edit-edit",
+          "base": {
+            "layer": "A",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "ours": {
+            "layer": "B",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          "theirs": {
+            "layer": "C",
+            "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "both-delete",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {}
+      },
+      "conflicts": []
+    }
+  },
+  {
+    "name": "both-edit-same",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+        }
+      }
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+        }
+      }
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {
+          "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "A",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          }
+        }
+      },
+      "conflicts": []
+    }
+  },
+  {
+    "name": "both-move-same",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {
+          "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "B",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        }
+      },
+      "conflicts": []
+    }
+  },
+  {
+    "name": "different-oid-added",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+        }
+      }
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "cf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+        }
+      }
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {
+          "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "A",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "A",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          "cf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "B",
+            "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+          }
+        }
+      },
+      "conflicts": []
+    }
+  },
+  {
+    "name": "layer-added-one-side",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          }
+        },
+        "objects": {}
+      },
+      "conflicts": []
+    }
+  },
+  {
+    "name": "layer-added-both-same-info",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          }
+        },
+        "objects": {}
+      },
+      "conflicts": []
+    }
+  },
+  {
+    "name": "layer-props-conflict",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "rgb:1,2,3",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {}
+      },
+      "conflicts": [
+        {
+          "oid": null,
+          "layer": "A",
+          "kind": "layer-props",
+          "base": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "ours": {
+            "name": "A",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          },
+          "theirs": {
+            "name": "A",
+            "props": {
+              "color": "rgb:1,2,3",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "S20-move-layer-vs-edit-content",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+        }
+      }
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {
+          "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "B",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          }
+        }
+      },
+      "conflicts": []
+    }
+  },
+  {
+    "name": "ours-delete-theirs-unchanged",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {}
+      },
+      "conflicts": []
+    }
+  },
+  {
+    "name": "theirs-delete-ours-unchanged",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {}
+      },
+      "conflicts": []
+    }
+  },
+  {
+    "name": "only-ours-added",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+        }
+      }
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {
+          "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "A",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          }
+        }
+      },
+      "conflicts": []
+    }
+  },
+  {
+    "name": "only-theirs-added",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+        }
+      }
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {
+          "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "A",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          }
+        }
+      },
+      "conflicts": []
+    }
+  },
+  {
+    "name": "ours-delete-theirs-move",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {}
+      },
+      "conflicts": [
+        {
+          "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+          "layer": null,
+          "kind": "delete-edit",
+          "base": {
+            "layer": "A",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "ours": null,
+          "theirs": {
+            "layer": "B",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "ours-move-theirs-delete",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {
+          "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "B",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        }
+      },
+      "conflicts": [
+        {
+          "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+          "layer": null,
+          "kind": "edit-delete",
+          "base": {
+            "layer": "A",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "ours": {
+            "layer": "B",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "theirs": null
+        }
+      ]
+    }
+  },
+  {
+    "name": "empty-base-both-add-different",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+        }
+      }
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+        }
+      }
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {
+          "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "A",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          }
+        }
+      },
+      "conflicts": [
+        {
+          "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+          "layer": null,
+          "kind": "add-add",
+          "base": null,
+          "ours": {
+            "layer": "A",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          "theirs": {
+            "layer": "B",
+            "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "layer-added-both-different-info",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          }
+        },
+        "objects": {}
+      },
+      "conflicts": [
+        {
+          "oid": null,
+          "layer": "B",
+          "kind": "layer-props",
+          "base": null,
+          "ours": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "theirs": {
+            "name": "B",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "move-and-edit-same-oid",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+        }
+      }
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "C",
+          "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+        }
+      }
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {
+          "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "B",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          }
+        }
+      },
+      "conflicts": [
+        {
+          "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+          "layer": null,
+          "kind": "edit-edit",
+          "base": {
+            "layer": "A",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "ours": {
+            "layer": "B",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          "theirs": {
+            "layer": "C",
+            "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "empty-everything",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {}
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {}
+      },
+      "conflicts": []
+    }
+  },
+  {
+    "name": "three-objects-independent-changes",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "cf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "cf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+        },
+        "cf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "3333333333333333333333333333333333333333333333333333333333333333"
+        }
+      }
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {
+          "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "A",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "A",
+            "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+          },
+          "cf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "B",
+            "blob": "3333333333333333333333333333333333333333333333333333333333333333"
+          }
+        }
+      },
+      "conflicts": []
+    }
+  },
+  {
+    "name": "many-changes",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "cf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+        },
+        "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "C",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "df2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+        }
+      }
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+        },
+        "cf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "C",
+          "blob": "3333333333333333333333333333333333333333333333333333333333333333"
+        },
+        "df2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+        }
+      }
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {
+          "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "A",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "C",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "df2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "A",
+            "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+          }
+        }
+      },
+      "conflicts": [
+        {
+          "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+          "layer": null,
+          "kind": "edit-edit",
+          "base": {
+            "layer": "A",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "ours": {
+            "layer": "A",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          "theirs": {
+            "layer": "A",
+            "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+          }
+        },
+        {
+          "oid": "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+          "layer": null,
+          "kind": "edit-delete",
+          "base": {
+            "layer": "A",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "ours": {
+            "layer": "C",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "theirs": null
+        },
+        {
+          "oid": "cf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+          "layer": null,
+          "kind": "delete-edit",
+          "base": {
+            "layer": "B",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "ours": null,
+          "theirs": {
+            "layer": "C",
+            "blob": "3333333333333333333333333333333333333333333333333333333333333333"
+          }
+        },
+        {
+          "oid": "df2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+          "layer": null,
+          "kind": "add-add",
+          "base": null,
+          "ours": {
+            "layer": "A",
+            "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+          },
+          "theirs": {
+            "layer": "A",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "doi-xung-hoan-doi-ours-theirs",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "B",
+          "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+        }
+      }
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "C",
+          "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+        }
+      }
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {
+          "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "B",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          }
+        }
+      },
+      "conflicts": [
+        {
+          "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+          "layer": null,
+          "kind": "edit-edit",
+          "base": {
+            "layer": "A",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "ours": {
+            "layer": "B",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          "theirs": {
+            "layer": "C",
+            "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "layer-props-and-object-conflict",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+        }
+      }
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "rgb:1,2,3",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        }
+      },
+      "objects": {
+        "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+          "layer": "A",
+          "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+        }
+      }
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {
+          "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f": {
+            "layer": "A",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          }
+        }
+      },
+      "conflicts": [
+        {
+          "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f",
+          "layer": null,
+          "kind": "edit-edit",
+          "base": {
+            "layer": "A",
+            "blob": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "ours": {
+            "layer": "A",
+            "blob": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          "theirs": {
+            "layer": "A",
+            "blob": "2222222222222222222222222222222222222222222222222222222222222222"
+          }
+        },
+        {
+          "oid": null,
+          "layer": "A",
+          "kind": "layer-props",
+          "base": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "ours": {
+            "name": "A",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          },
+          "theirs": {
+            "name": "A",
+            "props": {
+              "color": "rgb:1,2,3",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "large-500-objects",
+    "base": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "01234567-89ab-4def-8123-456789abcdef": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001f0"
+        },
+        "789abcde-f012-4456-989a-bcdef0123456": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001f1"
+        },
+        "ef012345-6789-4bcd-af01-23456789abcd": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001f2"
+        },
+        "56789abc-def0-4234-b678-9abcdef01234": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001f3"
+        },
+        "cdef0123-4567-49ab-8def-0123456789ab": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001e4"
+        },
+        "3456789a-bcde-4012-9456-789abcdef012": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001e5"
+        },
+        "abcdef01-2345-4789-abcd-ef0123456789": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001e6"
+        },
+        "12345678-9abc-4ef0-b234-56789abcdef0": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001e7"
+        },
+        "89abcdef-0123-4567-89ab-cdef01234567": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001e8"
+        },
+        "f0123456-789a-4cde-9012-3456789abcde": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001e9"
+        },
+        "6789abcd-ef01-4345-a789-abcdef012345": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001ea"
+        },
+        "def01234-5678-4abc-bef0-123456789abc": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001eb"
+        },
+        "456789ab-cdef-4123-8567-89abcdef0123": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001ec"
+        },
+        "bcdef012-3456-489a-9cde-f0123456789a": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001ed"
+        },
+        "23456789-abcd-4f01-a345-6789abcdef01": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001ee"
+        },
+        "9abcdef0-1234-4678-babc-def012345678": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001ef"
+        }
+      }
+    },
+    "ours": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "01234567-89ab-4def-8123-456789abcdef": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001f0"
+        },
+        "789abcde-f012-4456-989a-bcdef0123456": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001f1"
+        },
+        "ef012345-6789-4bcd-af01-23456789abcd": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001f2"
+        },
+        "56789abc-def0-4234-b678-9abcdef01234": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001f3"
+        },
+        "cdef0123-4567-49ab-8def-0123456789ab": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001e4"
+        },
+        "3456789a-bcde-4012-9456-789abcdef012": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001e5"
+        },
+        "abcdef01-2345-4789-abcd-ef0123456789": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001e6"
+        },
+        "12345678-9abc-4ef0-b234-56789abcdef0": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001e7"
+        },
+        "89abcdef-0123-4567-89ab-cdef01234567": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001e8"
+        },
+        "f0123456-789a-4cde-9012-3456789abcde": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001e9"
+        },
+        "6789abcd-ef01-4345-a789-abcdef012345": {
+          "layer": "C",
+          "blob": "0000000000000000000000000000000000000000000000000000000000002512"
+        },
+        "def01234-5678-4abc-bef0-123456789abc": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001eb"
+        },
+        "456789ab-cdef-4123-8567-89abcdef0123": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001ec"
+        },
+        "bcdef012-3456-489a-9cde-f0123456789a": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001ed"
+        },
+        "23456789-abcd-4f01-a345-6789abcdef01": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001ee"
+        },
+        "9abcdef0-1234-4678-babc-def012345678": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001ef"
+        }
+      }
+    },
+    "theirs": {
+      "layers": {
+        "A": {
+          "name": "A",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "B": {
+          "name": "B",
+          "props": {
+            "color": "aci:7",
+            "linetype": "continuous",
+            "lineweight": "default"
+          }
+        },
+        "C": {
+          "name": "C",
+          "props": {
+            "color": "aci:3",
+            "linetype": "dashed",
+            "lineweight": "lw:25"
+          }
+        }
+      },
+      "objects": {
+        "01234567-89ab-4def-8123-456789abcdef": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001f0"
+        },
+        "ef012345-6789-4bcd-af01-23456789abcd": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001f2"
+        },
+        "cdef0123-4567-49ab-8def-0123456789ab": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001e4"
+        },
+        "abcdef01-2345-4789-abcd-ef0123456789": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001e6"
+        },
+        "89abcdef-0123-4567-89ab-cdef01234567": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001e8"
+        },
+        "6789abcd-ef01-4345-a789-abcdef012345": {
+          "layer": "C",
+          "blob": "000000000000000000000000000000000000000000000000000000000000212a"
+        },
+        "456789ab-cdef-4123-8567-89abcdef0123": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001ec"
+        },
+        "23456789-abcd-4f01-a345-6789abcdef01": {
+          "layer": "A",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001ee"
+        },
+        "3456789a-bcde-4012-9456-789abcdef012": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001e5"
+        },
+        "9abcdef0-1234-4678-babc-def012345678": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001ef"
+        },
+        "f0123456-789a-4cde-9012-3456789abcde": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001e9"
+        },
+        "56789abc-def0-4234-b678-9abcdef01234": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001f3"
+        },
+        "bcdef012-3456-489a-9cde-f0123456789a": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001ed"
+        },
+        "12345678-9abc-4ef0-b234-56789abcdef0": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001e7"
+        },
+        "789abcde-f012-4456-989a-bcdef0123456": {
+          "layer": "B",
+          "blob": "00000000000000000000000000000000000000000000000000000000000001f1"
+        }
+      }
+    },
+    "expected": {
+      "merged": {
+        "layers": {
+          "A": {
+            "name": "A",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "B": {
+            "name": "B",
+            "props": {
+              "color": "aci:7",
+              "linetype": "continuous",
+              "lineweight": "default"
+            }
+          },
+          "C": {
+            "name": "C",
+            "props": {
+              "color": "aci:3",
+              "linetype": "dashed",
+              "lineweight": "lw:25"
+            }
+          }
+        },
+        "objects": {
+          "01234567-89ab-4def-8123-456789abcdef": {
+            "layer": "A",
+            "blob": "00000000000000000000000000000000000000000000000000000000000001f0"
+          },
+          "12345678-9abc-4ef0-b234-56789abcdef0": {
+            "layer": "B",
+            "blob": "00000000000000000000000000000000000000000000000000000000000001e7"
+          },
+          "23456789-abcd-4f01-a345-6789abcdef01": {
+            "layer": "A",
+            "blob": "00000000000000000000000000000000000000000000000000000000000001ee"
+          },
+          "3456789a-bcde-4012-9456-789abcdef012": {
+            "layer": "B",
+            "blob": "00000000000000000000000000000000000000000000000000000000000001e5"
+          },
+          "456789ab-cdef-4123-8567-89abcdef0123": {
+            "layer": "A",
+            "blob": "00000000000000000000000000000000000000000000000000000000000001ec"
+          },
+          "56789abc-def0-4234-b678-9abcdef01234": {
+            "layer": "B",
+            "blob": "00000000000000000000000000000000000000000000000000000000000001f3"
+          },
+          "6789abcd-ef01-4345-a789-abcdef012345": {
+            "layer": "C",
+            "blob": "0000000000000000000000000000000000000000000000000000000000002512"
+          },
+          "789abcde-f012-4456-989a-bcdef0123456": {
+            "layer": "B",
+            "blob": "00000000000000000000000000000000000000000000000000000000000001f1"
+          },
+          "89abcdef-0123-4567-89ab-cdef01234567": {
+            "layer": "A",
+            "blob": "00000000000000000000000000000000000000000000000000000000000001e8"
+          },
+          "9abcdef0-1234-4678-babc-def012345678": {
+            "layer": "B",
+            "blob": "00000000000000000000000000000000000000000000000000000000000001ef"
+          },
+          "abcdef01-2345-4789-abcd-ef0123456789": {
+            "layer": "A",
+            "blob": "00000000000000000000000000000000000000000000000000000000000001e6"
+          },
+          "bcdef012-3456-489a-9cde-f0123456789a": {
+            "layer": "B",
+            "blob": "00000000000000000000000000000000000000000000000000000000000001ed"
+          },
+          "cdef0123-4567-49ab-8def-0123456789ab": {
+            "layer": "A",
+            "blob": "00000000000000000000000000000000000000000000000000000000000001e4"
+          },
+          "ef012345-6789-4bcd-af01-23456789abcd": {
+            "layer": "A",
+            "blob": "00000000000000000000000000000000000000000000000000000000000001f2"
+          },
+          "f0123456-789a-4cde-9012-3456789abcde": {
+            "layer": "B",
+            "blob": "00000000000000000000000000000000000000000000000000000000000001e9"
+          }
+        }
+      },
+      "conflicts": [
+        {
+          "oid": "6789abcd-ef01-4345-a789-abcdef012345",
+          "layer": null,
+          "kind": "edit-edit",
+          "base": {
+            "layer": "A",
+            "blob": "00000000000000000000000000000000000000000000000000000000000001ea"
+          },
+          "ours": {
+            "layer": "C",
+            "blob": "0000000000000000000000000000000000000000000000000000000000002512"
+          },
+          "theirs": {
+            "layer": "C",
+            "blob": "000000000000000000000000000000000000000000000000000000000000212a"
+          }
+        }
+      ]
+    }
+  }
+]

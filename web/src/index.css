@@ -1,0 +1,86 @@
+/* Kiểu chung tối thiểu của cadgit web (P6-01).
+ * Màu sắc và chữ do Primer theme/theme Primer quyết định; ở đây chỉ:
+ * phông hệ thống, trạng thái :focus-visible nhìn thấy được bằng bàn phím,
+ * tôn trọng prefers-reduced-motion (DESIGN_SYSTEM.md §10, §11). */
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+code,
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace;
+}
+
+:focus-visible {
+  outline: 2px solid var(--fgColor-accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Nút điều khiển OpenLayers theo theme (sáng/tối), dùng biến Primer. */
+.cadgit-map .ol-control button {
+  background-color: var(--bgColor-default);
+  color: var(--fgColor-default);
+  border: 1px solid var(--borderColor-default);
+}
+
+/* Thước tỉ lệ (ScaleLine dạng thanh): góc dưới trái, nền và viền theo theme.
+   Dự án không nạp ol/ol.css nên các kiểu của thước khai báo tại đây, dùng biến Primer. */
+.cadgit-map .ol-scale-bar {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  padding: 20px 8px 18px;
+  border: 1px solid var(--borderColor-default);
+  border-radius: 6px;
+  background-color: var(--bgColor-default);
+  color: var(--fgColor-default);
+  pointer-events: none;
+}
+.cadgit-map .ol-scale-bar-inner {
+  display: flex;
+}
+.cadgit-map .ol-scale-singlebar {
+  position: relative;
+  height: 8px;
+  box-sizing: border-box;
+  border: 1px solid var(--fgColor-default);
+}
+.cadgit-map .ol-scale-singlebar-even {
+  background-color: var(--fgColor-muted);
+}
+.cadgit-map .ol-scale-singlebar-odd {
+  background-color: var(--bgColor-default);
+}
+.cadgit-map .ol-scale-step-text,
+.cadgit-map .ol-scale-text {
+  position: absolute;
+  font-size: 12px;
+  color: var(--fgColor-default);
+  white-space: nowrap;
+}
+.cadgit-map .ol-scale-step-text {
+  bottom: 2px;
+  transform: translateX(-50%);
+}
+.cadgit-map .ol-scale-text {
+  top: 3px;
+  left: 8px;
+}
+
+/* Primer ToggleSwitch tự in nhãn "On"/"Off" tiếng Anh (không có prop dịch): ẩn nhãn đó,
+   dùng nhãn "Bật"/"Tắt" tiếng Việt do BasemapToggle hiển thị. */
+.cadgit-basemap-switch > div > span[aria-hidden='true'] {
+  display: none;
+}

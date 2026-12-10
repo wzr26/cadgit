@@ -1,0 +1,67 @@
+# --- Secret / cấu hình riêng ---
+.env
+.env.*
+!.env.example
+*.local
+.demo-credentials
+
+# --- Node ---
+node_modules/
+dist/
+coverage/
+.npm/
+
+# --- Phat hanh (P9-04): goi CLI dong san, khong commit ---
+artifacts/
+
+# --- .NET ---
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# --- Python ---
+.venv/
+__pycache__/
+*.pyc
+
+# --- AutoCAD ---
+*.dwg
+*.dwl
+*.dwl2
+*.bak
+*.cadgit/
+.cadgit/
+
+# --- Dữ liệu thô (giữ lại bản đã xử lý trong data/osm/) ---
+# Ghi chú Windows: pattern *.dxf khớp cả thư mục "CadGit.Dxf" (không phân biệt
+# hoa/thường) nên phải mở lại tường minh cho project và fixture nhỏ (P4-02).
+data/raw/
+*.dxf
+!client/CadGit.Dxf/
+!client/CadGit.Dxf.Tests/fixtures/*.dxf
+
+# --- Hệ điều hành ---
+Thumbs.db
+.DS_Store
+
+# --- GIỮ NGUYÊN (không được loại) ---
+# spec/vectors/**  : test vector dùng chung C# <-> TS
+# data/osm/*.json  : dữ liệu demo thật (OpenStreetMap, ODbL)
+# data/SOURCES.md  : ghi nguồn dữ liệu
+
+# --- Kho kiểm thử cadgit_v2: KHÔNG đưa tài liệu nội bộ lên ---
+docs/
+AGENTS.md
+CLAUDE.md
+STATUS.md
+HANDOFF*.md
+PROGRESS*.html
+audit-*.html
+seed-demo.log
+/deploy/*
+!/deploy/docker-entrypoint.sh
+docker-compose.prod.yml
+.env.prod*
+.github/

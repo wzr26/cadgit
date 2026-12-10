@@ -1,0 +1,41 @@
+{
+  "format": "cadgit-wt/1",
+  "units": "m",
+  "syncCommit": null,
+  "layers": {
+    "A": { "name": "A", "props": { "color": "aci:7", "linetype": "continuous", "lineweight": "default" } },
+    "B": { "name": "B", "props": { "color": "aci:3", "linetype": "dashed", "lineweight": "lw:25" } },
+    "C": { "name": "C", "props": { "color": "aci:7", "linetype": "continuous", "lineweight": "default" } }
+  },
+  "entities": [
+    {
+      "handle": "101",
+      "layer": "A",
+      "xdata": { "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f" },
+      "type": "Line",
+      "geom": { "start": [1, 2, 0], "end": [5, 2, 0] },
+      "props": { "color": "bylayer", "linetype": "bylayer", "lineweight": "bylayer" }
+    },
+    {
+      "handle": "102",
+      "layer": "A",
+      "type": "Circle",
+      "geom": { "center": [10.5, -3.25, 0], "radius": 2.5 },
+      "props": { "color": "aci:3", "linetype": "continuous", "lineweight": "lw:25" }
+    },
+    {
+      "handle": "103",
+      "layer": "B",
+      "xdata": { "oid": "bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f" },
+      "type": "Hatch",
+      "props": { "color": "bylayer", "linetype": "bylayer", "lineweight": "bylayer" }
+    },
+    {
+      "handle": "104",
+      "layer": "C",
+      "type": "Point",
+      "geom": { "position": [0, 0, 0] },
+      "props": { "color": "bylayer", "linetype": "bylayer", "lineweight": "bylayer" }
+    }
+  ]
+}

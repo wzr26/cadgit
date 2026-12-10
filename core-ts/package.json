@@ -1,0 +1,38 @@
+{
+  "name": "@cadgit/core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Core library of cadgit: canonical JSON, quantization, hashing, entity schema",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "files": [
+    "dist"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --project tsconfig.build.json",
+    "vectors": "npm run build && node scripts/generate-vectors.mjs && node scripts/generate-tree-vectors.mjs && node scripts/generate-merge-vectors.mjs",
+    "vectors:tree-reject": "npm run build && node scripts/generate-tree-reject-vectors.mjs",
+    "vectors:fuzz": "npm run build && node scripts/generate-fuzz-vectors.mjs"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.5"
+  }
+}

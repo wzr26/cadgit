@@ -1,0 +1,26 @@
+{
+  "format": "cadgit-wt/1",
+  "units": "m",
+  "syncCommit": null,
+  "layers": {
+    "A": { "name": "A", "props": { "color": "aci:7", "linetype": "continuous", "lineweight": "default" } }
+  },
+  "entities": [
+    {
+      "handle": "101",
+      "layer": "A",
+      "xdata": { "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f" },
+      "type": "Line",
+      "geom": { "start": [1, 2, 0], "end": [5, 2, 0] },
+      "props": { "color": "bylayer", "linetype": "bylayer", "lineweight": "bylayer" }
+    },
+    {
+      "handle": "102",
+      "layer": "A",
+      "xdata": { "oid": "3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f" },
+      "type": "Line",
+      "geom": { "start": [1, 2, 0], "end": [5, 2, 0] },
+      "props": { "color": "bylayer", "linetype": "bylayer", "lineweight": "bylayer" }
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+[
+  {
+    "key": "LOP-01",
+    "name": "LOP-01",
+    "color": "aci:7"
+  },
+  {
+    "key": "LOP-02",
+    "name": "LOP-02",
+    "color": "aci:7"
+  },
+  {
+    "key": "LOP-03",
+    "name": "LOP-03",
+    "color": "aci:7"
+  },
+  {
+    "key": "LOP-04",
+    "name": "LOP-04",
+    "color": "aci:7"
+  },
+  {
+    "key": "LOP-05",
+    "name": "LOP-05",
+    "color": "aci:7"
+  },
+  {
+    "key": "LOP-06",
+    "name": "LOP-06",
+    "color": "aci:7"
+  },
+  {
+    "key": "LOP-07",
+    "name": "LOP-07",
+    "color": "aci:7"
+  },
+  {
+    "key": "LOP-08",
+    "name": "LOP-08",
+    "color": "aci:7"
+  },
+  {
+    "key": "LOP-09",
+    "name": "LOP-09",
+    "color": "aci:7"
+  },
+  {
+    "key": "LOP-10",
+    "name": "LOP-10",
+    "color": "aci:7"
+  },
+  {
+    "key": "LOP-11",
+    "name": "LOP-11",
+    "color": "aci:50"
+  },
+  {
+    "key": "LOP-12",
+    "name": "LOP-12",
+    "color": "aci:80"
+  },
+  {
+    "key": "LOP-13",
+    "name": "LOP-13",
+    "color": "aci:130"
+  },
+  {
+    "key": "LOP-14",
+    "name": "LOP-14",
+    "color": "aci:190"
+  },
+  {
+    "key": "LOP-15",
+    "name": "LOP-15",
+    "color": "aci:250"
+  },
+  {
+    "key": "LOP-16",
+    "name": "LOP-16",
+    "color": "aci:3"
+  },
+  {
+    "key": "LOP-17",
+    "name": "LOP-17",
+    "color": "aci:6"
+  },
+  {
+    "key": "LOP-18",
+    "name": "LOP-18",
+    "color": "aci:30"
+  },
+  {
+    "key": "LOP-19",
+    "name": "LOP-19",
+    "color": "aci:60"
+  },
+  {
+    "key": "LOP-20",
+    "name": "LOP-20",
+    "color": "aci:90"
+  },
+  {
+    "key": "LOP-21",
+    "name": "LOP-21",
+    "color": "aci:150"
+  },
+  {
+    "key": "LOP-22",
+    "name": "LOP-22",
+    "color": "aci:210"
+  },
+  {
+    "key": "LOP-23",
+    "name": "LOP-23",
+    "color": "aci:1"
+  },
+  {
+    "key": "LOP-24",
+    "name": "LOP-24",
+    "color": "aci:4"
+  },
+  {
+    "key": "LOP-25",
+    "name": "LOP-25",
+    "color": "aci:8"
+  },
+  {
+    "key": "LOP-26",
+    "name": "LOP-26",
+    "color": "aci:40"
+  },
+  {
+    "key": "LOP-27",
+    "name": "LOP-27",
+    "color": "aci:70"
+  },
+  {
+    "key": "LOP-28",
+    "name": "LOP-28",
+    "color": "aci:110"
+  },
+  {
+    "key": "LOP-29",
+    "name": "LOP-29",
+    "color": "aci:170"
+  },
+  {
+    "key": "LOP-30",
+    "name": "LOP-30",
+    "color": "aci:230"
+  },
+  {
+    "key": "LOP-31",
+    "name": "LOP-31",
+    "color": "aci:2"
+  },
+  {
+    "key": "LOP-32",
+    "name": "LOP-32",
+    "color": "aci:5"
+  },
+  {
+    "key": "LOP-33",
+    "name": "LOP-33",
+    "color": "aci:9"
+  },
+  {
+    "key": "LOP-34",
+    "name": "LOP-34",
+    "color": "aci:50"
+  },
+  {
+    "key": "LOP-35",
+    "name": "LOP-35",
+    "color": "aci:80"
+  },
+  {
+    "key": "LOP-36",
+    "name": "LOP-36",
+    "color": "aci:130"
+  },
+  {
+    "key": "LOP-37",
+    "name": "LOP-37",
+    "color": "aci:190"
+  },
+  {
+    "key": "LOP-38",
+    "name": "LOP-38",
+    "color": "aci:250"
+  },
+  {
+    "key": "LOP-39",
+    "name": "LOP-39",
+    "color": "aci:3"
+  },
+  {
+    "key": "LOP-40",
+    "name": "LOP-40",
+    "color": "aci:6"
+  },
+  {
+    "key": "LOP-41",
+    "name": "LOP-41",
+    "color": "aci:30"
+  },
+  {
+    "key": "LOP-42",
+    "name": "LOP-42",
+    "color": "aci:60"
+  },
+  {
+    "key": "LOP-43",
+    "name": "LOP-43",
+    "color": "aci:90"
+  },
+  {
+    "key": "LOP-44",
+    "name": "LOP-44",
+    "color": "aci:150"
+  },
+  {
+    "key": "LOP-45",
+    "name": "LOP-45",
+    "color": "aci:210"
+  },
+  {
+    "key": "LOP-46",
+    "name": "LOP-46",
+    "color": "aci:1"
+  },
+  {
+    "key": "LOP-47",
+    "name": "LOP-47",
+    "color": "aci:4"
+  },
+  {
+    "key": "LOP-48",
+    "name": "LOP-48",
+    "color": "aci:8"
+  },
+  {
+    "key": "LOP-49",
+    "name": "LOP-49",
+    "color": "aci:40"
+  },
+  {
+    "key": "LOP-50",
+    "name": "LOP-50",
+    "color": "aci:70"
+  },
+  {
+    "key": "LOP-51",
+    "name": "LOP-51",
+    "color": "aci:110"
+  },
+  {
+    "key": "LOP-52",
+    "name": "LOP-52",
+    "color": "aci:170"
+  },
+  {
+    "key": "LOP-53",
+    "name": "LOP-53",
+    "color": "aci:230"
+  },
+  {
+    "key": "LOP-54",
+    "name": "LOP-54",
+    "color": "aci:2"
+  },
+  {
+    "key": "LOP-55",
+    "name": "LOP-55",
+    "color": "aci:5"
+  },
+  {
+    "key": "LOP-56",
+    "name": "LOP-56",
+    "color": "aci:9"
+  },
+  {
+    "key": "LOP-57",
+    "name": "LOP-57",
+    "color": "aci:50"
+  },
+  {
+    "key": "LOP-58",
+    "name": "LOP-58",
+    "color": "aci:80"
+  },
+  {
+    "key": "LOP-59",
+    "name": "LOP-59",
+    "color": "aci:130"
+  },
+  {
+    "key": "LOP-60",
+    "name": "LOP-60",
+    "color": "aci:190"
+  },
+  {
+    "key": "LOP-61",
+    "name": "LOP-61",
+    "color": "aci:250"
+  },
+  {
+    "key": "LOP-62",
+    "name": "LOP-62",
+    "color": "aci:3"
+  },
+  {
+    "key": "LOP-63",
+    "name": "LOP-63",
+    "color": "aci:6"
+  },
+  {
+    "key": "LOP-64",
+    "name": "LOP-64",
+    "color": "aci:30"
+  },
+  {
+    "key": "LOP-65",
+    "name": "LOP-65",
+    "color": "aci:60"
+  },
+  {
+    "key": "LOP-66",
+    "name": "LOP-66",
+    "color": "aci:90"
+  },
+  {
+    "key": "LOP-67",
+    "name": "LOP-67",
+    "color": "aci:150"
+  },
+  {
+    "key": "LOP-68",
+    "name": "LOP-68",
+    "color": "aci:210"
+  },
+  {
+    "key": "LOP-69",
+    "name": "LOP-69",
+    "color": "aci:1"
+  },
+  {
+    "key": "LOP-70",
+    "name": "LOP-70",
+    "color": "aci:4"
+  }
+]

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage
+  SchemaVersion="1.0"
+  AppVersion="0.1.0"
+  ProductCode="{A3F1B2C4-5D6E-4F70-81A2-B3C4D5E6F708}"
+  UpgradeCode="{B4C2D3E5-6F70-4182-93B4-C5D6E7F80919}"
+  Name="cadgit">
+  <Description>Quan ly phien ban ban ve AutoCAD kieu GitHub (cadgit). Tu nap khi khoi dong AutoCAD 2021-2024.</Description>
+  <CompanyDetails Name="cadgit" />
+  <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R24.0" SeriesMax="R24.3" />
+  <Components Description="AutoCAD 2021-2024 (.NET Framework 4.8)">
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R24.0" SeriesMax="R24.3" />
+    <ComponentEntry AppName="CadGit" Version="0.1.0" ModuleName="./Contents/CadGit.AutoCAD.dll" AppDescription="Lenh CG_* cua cadgit" PerDocument="False" LoadOnCommandInvocation="True">
+      <Commands GroupName="CADGIT">
+        <Command Global="CG_CONFIG" Local="CG_CONFIG" />
+        <Command Global="CG_LOGIN" Local="CG_LOGIN" />
+        <Command Global="CG_LOGOUT" Local="CG_LOGOUT" />
+        <Command Global="CG_INIT" Local="CG_INIT" />
+        <Command Global="CG_CLONE" Local="CG_CLONE" />
+        <Command Global="CG_ADD" Local="CG_ADD" />
+        <Command Global="CG_STATUS" Local="CG_STATUS" />
+        <Command Global="CG_COMMIT" Local="CG_COMMIT" />
+        <Command Global="CG_LOG" Local="CG_LOG" />
+        <Command Global="CG_DIFF" Local="CG_DIFF" />
+        <Command Global="CG_REVERT" Local="CG_REVERT" />
+        <Command Global="CG_FETCH" Local="CG_FETCH" />
+        <Command Global="CG_PULL" Local="CG_PULL" />
+        <Command Global="CG_PUSH" Local="CG_PUSH" />
+        <Command Global="CG_RESOLVE" Local="CG_RESOLVE" />
+        <Command Global="CG_BRANCH" Local="CG_BRANCH" />
+        <Command Global="CG_SWITCH" Local="CG_SWITCH" />
+        <Command Global="CG_MERGE" Local="CG_MERGE" />
+        <Command Global="CG_BLAME" Local="CG_BLAME" />
+        <Command Global="CG_UNTRACK" Local="CG_UNTRACK" />
+        <Command Global="CG_CLEANUP" Local="CG_CLEANUP" />
+        <Command Global="CG_PANEL" Local="CG_PANEL" />
+      </Commands>
+    </ComponentEntry>
+  </Components>
+</ApplicationPackage>

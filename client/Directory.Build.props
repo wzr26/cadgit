@@ -1,0 +1,16 @@
+<Project>
+  <!--
+    Phien ban mot nguon cho moi du an .NET (P9-04). SDK tu them +commit vao
+    AssemblyInformationalVersion tu SourceRevisionId; lenh version doc
+    attribute nay. Publish truyen /p:SourceRevisionId=<commit>.
+    Build tay khong truyen thi hien +dev.
+  -->
+  <PropertyGroup>
+    <Version>0.1.0</Version>
+    <SourceRevisionId Condition="'$(SourceRevisionId)' == ''">dev</SourceRevisionId>
+    <InformationalVersion>$(Version)</InformationalVersion>
+    <!-- Dong nhat C# 12 nhu cac project khac (netstandard2.0 mac dinh C# 7.3
+         tren mot so SDK, khong dich duoc file-scoped namespace). -->
+    <LangVersion Condition="'$(LangVersion)' == ''">12</LangVersion>
+  </PropertyGroup>
+</Project>

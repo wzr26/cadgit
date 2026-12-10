@@ -1,0 +1,20 @@
+<Project Sdk="WixToolset.Sdk/6.0.2">
+  <!--
+    Bo cai MSI cho plugin AutoCAD (P9-05): cai THEO NGUOI DUNG (khong can
+    quyen quan tri) vao %APPDATA%\Autodesk\ApplicationPlugins\cadgit.bundle.
+    WiX SDK khong doc Directory.Build.props nen khai bao phien ban truc tiep
+    o day; GIU DONG BO TAY voi client/Directory.Build.props (hien tai 0.1.0).
+    UpgradeCode KHONG BAO GIO DOI (ghi trong bao cao P9-05).
+  -->
+  <PropertyGroup>
+    <CadGitVersion>0.1.0</CadGitVersion>
+    <OutputName>cadgit-plugin-$(CadGitVersion)</OutputName>
+    <OutputType>Package</OutputType>
+    <DefineConstants>ProductVersion=$(CadGitVersion)</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Thu muc dist/cadgit.bundle do scripts/package-plugin.ps1 tao ra. -->
+    <BindInputPaths Include="..\dist" />
+  </ItemGroup>
+</Project>

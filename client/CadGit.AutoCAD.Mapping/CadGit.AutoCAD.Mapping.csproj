@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <RootNamespace>CadGit.AutoCAD.Mapping</RootNamespace>
+    <AssemblyName>CadGit.AutoCAD.Mapping</AssemblyName>
+    <!-- Bat nullable de chu thich ? co tac dung (giong CadGit.Core). -->
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CadGit.Core\CadGit.Core.csproj" />
+  </ItemGroup>
+
+</Project>

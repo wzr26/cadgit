@@ -1,0 +1,43 @@
+{
+  "name": "@cadgit/server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CadGit server: API cho web, plugin AutoCAD va CLI",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "migrate": "tsx src/migrate.ts",
+    "create-site-admin": "tsx scripts/create-site-admin.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "tsc --project tsconfig.build.json && node -e \"require('node:fs').copyFileSync('src/auth/common-passwords.txt','dist/auth/common-passwords.txt')\"",
+    "lint:api": "redocly lint ../spec/openapi.yaml --config ../redocly.yaml"
+  },
+  "dependencies": {
+    "@cadgit/core": "file:../core-ts",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "nodemailer": "^7.0.13",
+    "pg": "^8.16.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@apidevtools/swagger-parser": "^13.1.0",
+    "@redocly/cli": "^2.71.0",
+    "@types/express": "^5.0.3",
+    "@types/node": "^26.6.5",
+    "@types/nodemailer": "^8.0.2",
+    "@types/pg": "^8.15.5",
+    "@types/supertest": "^6.0.3",
+    "ajv": "^8.20.0",
+    "supertest": "^7.1.4",
+    "tsx": "^4.20.6",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.5"
+  },
+  "license": "UNLICENSED"
+}

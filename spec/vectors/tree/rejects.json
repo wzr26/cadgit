@@ -1,0 +1,1142 @@
+[
+  {
+    "name": "oid-o-hai-layer",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "b11ebd67fcd1d67bf120c63f715cf068e5ed5a993797a1e074f447be677050e2"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"B\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "c1d6410c00a4f2ffe1aa4d09bd067fd81ab704df5244c4b49864e4005108e9ac"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"b11ebd67fcd1d67bf120c63f715cf068e5ed5a993797a1e074f447be677050e2\"],[\"B\",\"c1d6410c00a4f2ffe1aa4d09bd067fd81ab704df5244c4b49864e4005108e9ac\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "f9156b66303cb51399be7f42b58f3f1ba333e365ef21978d6989690f4c296e2e"
+      }
+    ],
+    "root": "f9156b66303cb51399be7f42b58f3f1ba333e365ef21978d6989690f4c296e2e",
+    "error": {
+      "code": "bad_object",
+      "reason": "tree_invariant"
+    }
+  },
+  {
+    "name": "bucket-sai-tien-to",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"aa\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "e50f1bc7532485b8597d0cd30accf7e1eb2cf0764c4656a91d474fb045f6eb6d"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"e50f1bc7532485b8597d0cd30accf7e1eb2cf0764c4656a91d474fb045f6eb6d\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "33069b2fc0e7b6f6a76c83174943cfc987392ff699b678abb9395755a2b7ffa1"
+      }
+    ],
+    "root": "33069b2fc0e7b6f6a76c83174943cfc987392ff699b678abb9395755a2b7ffa1",
+    "error": {
+      "code": "bad_object",
+      "reason": "tree_invariant"
+    }
+  },
+  {
+    "name": "bucket-khong-sap-xep",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"],[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "55fae5e4ab6408565bd15b2599647f6075f4530bc6deafd859aff30a8da9b254"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"55fae5e4ab6408565bd15b2599647f6075f4530bc6deafd859aff30a8da9b254\"]],\"name\":\"A\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "3babb88ddfbdfd1bb6dd02fa22443a113439352fc9d758a22bf1cf07d8af889e"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"3babb88ddfbdfd1bb6dd02fa22443a113439352fc9d758a22bf1cf07d8af889e\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "1b4649b2bc92c0ce654565f546af663d35e380f8a34fd4120601d8683d020f5e"
+      }
+    ],
+    "root": "1b4649b2bc92c0ce654565f546af663d35e380f8a34fd4120601d8683d020f5e",
+    "error": {
+      "code": "bad_object",
+      "reason": "tree_invariant"
+    }
+  },
+  {
+    "name": "bucket-trung-oid",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"],[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "3275c16cf636aed5cf83a9331c56974a7b0796018dc5ebeab53eca38c474b595"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"3275c16cf636aed5cf83a9331c56974a7b0796018dc5ebeab53eca38c474b595\"]],\"name\":\"A\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "022237341c3e9283920b5d657b046a45feb76d6a6f5902b28a155bed05ea0a0b"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"022237341c3e9283920b5d657b046a45feb76d6a6f5902b28a155bed05ea0a0b\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "7ae8581c98d9d7f47c88ec1bdd6ab8af47d962f887b890126d5972a394889e21"
+      }
+    ],
+    "root": "7ae8581c98d9d7f47c88ec1bdd6ab8af47d962f887b890126d5972a394889e21",
+    "error": {
+      "code": "bad_object",
+      "reason": "tree_invariant"
+    }
+  },
+  {
+    "name": "bucket-rong",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[],\"t\":\"bucket\",\"v\":1}",
+        "hash": "9cc792e8c8e921df9e7483950bec54c97285d070810686e3f2bf8022cc905fa8"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"9cc792e8c8e921df9e7483950bec54c97285d070810686e3f2bf8022cc905fa8\"]],\"name\":\"A\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "e0d8891a2498ccc11b315d2ebb91c5897dc62477497fa57fc2c2990c1c674e88"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"e0d8891a2498ccc11b315d2ebb91c5897dc62477497fa57fc2c2990c1c674e88\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "c67a19cc8ee3c7dea9c86ee5531262a3d14f44ecd0c8ec886d30294497d30956"
+      }
+    ],
+    "root": "c67a19cc8ee3c7dea9c86ee5531262a3d14f44ecd0c8ec886d30294497d30956",
+    "error": {
+      "code": "bad_object",
+      "reason": "tree_invariant"
+    }
+  },
+  {
+    "name": "layer-buckets-khong-sap-xep",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"cf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "9ddd95bed507efd45cda154739d8f7afe6ea4a815e0d26194664e6eb5f71c37e"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"cf\",\"9ddd95bed507efd45cda154739d8f7afe6ea4a815e0d26194664e6eb5f71c37e\"],[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "8c3abd5970848b09047fb22866bc1173a951c58af557bfcbf0ef959ea0c275ce"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"8c3abd5970848b09047fb22866bc1173a951c58af557bfcbf0ef959ea0c275ce\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "eccc83150084901bac60ec994d94b1967a3d52edf0c3aa07d3a9584383bd641c"
+      }
+    ],
+    "root": "eccc83150084901bac60ec994d94b1967a3d52edf0c3aa07d3a9584383bd641c",
+    "error": {
+      "code": "bad_object",
+      "reason": "tree_invariant"
+    }
+  },
+  {
+    "name": "root-layers-khong-sap-xep",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "b11ebd67fcd1d67bf120c63f715cf068e5ed5a993797a1e074f447be677050e2"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"bf2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "83efca185d698ced165a3b69062f74a40e0a7c50612bdd1c0f6e2c57d672ab72"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"83efca185d698ced165a3b69062f74a40e0a7c50612bdd1c0f6e2c57d672ab72\"]],\"name\":\"B\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "349c971c5239bfbda159f8aa323ebabbe1fff7465fc8406f02f9ddac48e6c7c4"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"B\",\"349c971c5239bfbda159f8aa323ebabbe1fff7465fc8406f02f9ddac48e6c7c4\"],[\"A\",\"b11ebd67fcd1d67bf120c63f715cf068e5ed5a993797a1e074f447be677050e2\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "a7e9b541b0ae461ec3e6a1ba8e13c0be502d6807ede0cda60162258a5783dd37"
+      }
+    ],
+    "root": "a7e9b541b0ae461ec3e6a1ba8e13c0be502d6807ede0cda60162258a5783dd37",
+    "error": {
+      "code": "bad_object",
+      "reason": "tree_invariant"
+    }
+  },
+  {
+    "name": "key-lech-ten-layer",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "b11ebd67fcd1d67bf120c63f715cf068e5ed5a993797a1e074f447be677050e2"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"B\",\"b11ebd67fcd1d67bf120c63f715cf068e5ed5a993797a1e074f447be677050e2\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "3c3e9308ca99ec5ff4536b8dd42d44ee95eb67aad97c7e7c75b7467f32db167b"
+      }
+    ],
+    "root": "3c3e9308ca99ec5ff4536b8dd42d44ee95eb67aad97c7e7c75b7467f32db167b",
+    "error": {
+      "code": "bad_object",
+      "reason": "tree_invariant"
+    }
+  },
+  {
+    "name": "ten-layer-ky-tu-cap-lt",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A<B\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "122bce316d58a933bb357d814a60deeec8690dac83e9d9ed3ebf6f20e6470cf5"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"122bce316d58a933bb357d814a60deeec8690dac83e9d9ed3ebf6f20e6470cf5\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "5b8a1ced1fce7502c74ed3c27999f2eb5a89e3bab36eca478ca5b85eb4f03b54"
+      }
+    ],
+    "root": "5b8a1ced1fce7502c74ed3c27999f2eb5a89e3bab36eca478ca5b85eb4f03b54",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "ten-layer-ky-tu-cap-gt",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A>B\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "dc680023fe56a6dfa82decf673546ea6079ac42e77b030cbe00b4ac071b6cc18"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"dc680023fe56a6dfa82decf673546ea6079ac42e77b030cbe00b4ac071b6cc18\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "d606d2879ffadf98c78df28d8b10f348edf19919fea5cba2bed378a7503ae858"
+      }
+    ],
+    "root": "d606d2879ffadf98c78df28d8b10f348edf19919fea5cba2bed378a7503ae858",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "ten-layer-ky-tu-cap-slash",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A/B\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "c4f766515b508baa2c5f0e73293e4cd37ca77ed806d9562be5bda66f5aa23186"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"c4f766515b508baa2c5f0e73293e4cd37ca77ed806d9562be5bda66f5aa23186\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "4f1253b0721c4cb7e79be0b463bcd65896e895ae5f5d9778469f325ae29e72d6"
+      }
+    ],
+    "root": "4f1253b0721c4cb7e79be0b463bcd65896e895ae5f5d9778469f325ae29e72d6",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "ten-layer-ky-tu-cap-backslash",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A\\\\B\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "2f2d034fc9e09c748bf304df369e4f1b9efb56d730f93b586a6a347feb43d49f"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"2f2d034fc9e09c748bf304df369e4f1b9efb56d730f93b586a6a347feb43d49f\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "7b4ac19d5ef37cf726cb6e0333be260ba80a5b56e10339a2ea5907c8ee854dce"
+      }
+    ],
+    "root": "7b4ac19d5ef37cf726cb6e0333be260ba80a5b56e10339a2ea5907c8ee854dce",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "ten-layer-ky-tu-cap-quote",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A\\\"B\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "c217e70889a9c39be113249975fd1d32804ead5a00900808fa3502f01a8fae40"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"c217e70889a9c39be113249975fd1d32804ead5a00900808fa3502f01a8fae40\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "e8f1c875392e3d2960148b939513cb5a929d3341db5929b1bb3b7af11f576f19"
+      }
+    ],
+    "root": "e8f1c875392e3d2960148b939513cb5a929d3341db5929b1bb3b7af11f576f19",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "ten-layer-ky-tu-cap-colon",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A:B\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "6d5839d54aa1449e7e4e148e39b18be8d13b87132b3782f847a20f962013ba6d"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"6d5839d54aa1449e7e4e148e39b18be8d13b87132b3782f847a20f962013ba6d\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "abb8966163cc3df755d1056c5ff5ad7f72a8f551301addfa01cc8d7f5a18b960"
+      }
+    ],
+    "root": "abb8966163cc3df755d1056c5ff5ad7f72a8f551301addfa01cc8d7f5a18b960",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "ten-layer-ky-tu-cap-semicolon",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A;B\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "2157b4222840acaae03cd8acc3411716bf5fa36b3582d88a8305cece9b825786"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"2157b4222840acaae03cd8acc3411716bf5fa36b3582d88a8305cece9b825786\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "001dda69ca977959e19f9800e6663d1fa103b3c8896ffb6a449f6b43d0dd9adc"
+      }
+    ],
+    "root": "001dda69ca977959e19f9800e6663d1fa103b3c8896ffb6a449f6b43d0dd9adc",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "ten-layer-ky-tu-cap-question",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A?B\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "7482f272f19fcb3c3cfec6e2b54864951abdb8646ce65a6faa830e30c446f3a7"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"7482f272f19fcb3c3cfec6e2b54864951abdb8646ce65a6faa830e30c446f3a7\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "cb4a075135744c5fea15df82ad8d6c9a492a69ef41dd2341a3ca0ebebd3d8e35"
+      }
+    ],
+    "root": "cb4a075135744c5fea15df82ad8d6c9a492a69ef41dd2341a3ca0ebebd3d8e35",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "ten-layer-ky-tu-cap-star",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A*B\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "e96dd780134ebafac583c636ad3bb3ee1d7a90e40d57520795f8c993f93ad714"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"e96dd780134ebafac583c636ad3bb3ee1d7a90e40d57520795f8c993f93ad714\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "40b07a4a599ae1e6dc4ec359dc6b3d37a5de4fe6d0afac95b176fd2b00d2977b"
+      }
+    ],
+    "root": "40b07a4a599ae1e6dc4ec359dc6b3d37a5de4fe6d0afac95b176fd2b00d2977b",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "ten-layer-ky-tu-cap-pipe",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A|B\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "15986d818ac158edd1124bdee31330276a76d2a0aef9efebaf2d17e331e60d16"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"15986d818ac158edd1124bdee31330276a76d2a0aef9efebaf2d17e331e60d16\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "4e798cb778cf0173191df232460ea1fcedfb366c6aac167cee589e235923f5ee"
+      }
+    ],
+    "root": "4e798cb778cf0173191df232460ea1fcedfb366c6aac167cee589e235923f5ee",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "ten-layer-ky-tu-cap-comma",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A,B\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "15fc281f5dc306383d8400f4a915b7f599561d98c094948abd343e5fb629a41a"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"15fc281f5dc306383d8400f4a915b7f599561d98c094948abd343e5fb629a41a\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "29e6e0375a145ae2c4badbffff42d9dbf5a3e8e281a91842d76c48e0da455a1a"
+      }
+    ],
+    "root": "29e6e0375a145ae2c4badbffff42d9dbf5a3e8e281a91842d76c48e0da455a1a",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "ten-layer-ky-tu-cap-equal",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A=B\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "bc0e90abbc1bcd2865e2315133ea2bad2a3ac78cb91ffa1fef64b7e175b5e081"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"bc0e90abbc1bcd2865e2315133ea2bad2a3ac78cb91ffa1fef64b7e175b5e081\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "bef64d755766491e46e94a4e39fa36d359691eaa2b21bd3844455f3c68caa295"
+      }
+    ],
+    "root": "bef64d755766491e46e94a4e39fa36d359691eaa2b21bd3844455f3c68caa295",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "ten-layer-ky-tu-dieu-khien",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A\\u0007B\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "8becf39c82f68a7fd3c6138ae60a4712fbae3eca5cf85e212d3a6a18e19269ee"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"8becf39c82f68a7fd3c6138ae60a4712fbae3eca5cf85e212d3a6a18e19269ee\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "4c0a4a17c5ca2d492821855d77a4ecec9e1740a92e56d66eca23f267787d901f"
+      }
+    ],
+    "root": "4c0a4a17c5ca2d492821855d77a4ecec9e1740a92e56d66eca23f267787d901f",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "props-color-sai",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A\",\"props\":{\"color\":\"purple\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "493ff3bc2eeb617a8087962ff391fe2c31daed2d27b027cbc6f7bea0a16aa09a"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"493ff3bc2eeb617a8087962ff391fe2c31daed2d27b027cbc6f7bea0a16aa09a\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "5b411c82bc30298a516edb4360055902e7c65cddcc3e9e8402736191d79db3dd"
+      }
+    ],
+    "root": "5b411c82bc30298a516edb4360055902e7c65cddcc3e9e8402736191d79db3dd",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "props-linetype-bylayer",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"bylayer\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "c2ee49e9723c597c10cd408a87fe49385ab2c3becca579ccd9d07a11ae684e9d"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"c2ee49e9723c597c10cd408a87fe49385ab2c3becca579ccd9d07a11ae684e9d\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "036f96b5a168bf152cb83d00e52fb076947d73cca2aaf4f84a9137cf082ebbc1"
+      }
+    ],
+    "root": "036f96b5a168bf152cb83d00e52fb076947d73cca2aaf4f84a9137cf082ebbc1",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "props-lineweight-byblock",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"byblock\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "8b26506cdaf6b6b042253fa8ff3a3912c367f54470c0019c93a7478d5eae1604"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"8b26506cdaf6b6b042253fa8ff3a3912c367f54470c0019c93a7478d5eae1604\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "f15667c96bb652bbb2689337f4a6ca2a5d6a8ebfd2248786d23be585dac01b6f"
+      }
+    ],
+    "root": "f15667c96bb652bbb2689337f4a6ca2a5d6a8ebfd2248786d23be585dac01b6f",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "props-thieu-color",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A\",\"props\":{\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "00ace26d60bf757d14822fe0b9a8fdbf02d2abe71abcc23550fa9b6a2630df28"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"00ace26d60bf757d14822fe0b9a8fdbf02d2abe71abcc23550fa9b6a2630df28\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "df1493af0fa04bb1fdabbecb635f43d82514084e1069896bc4d02947cbe50928"
+      }
+    ],
+    "root": "df1493af0fa04bb1fdabbecb635f43d82514084e1069896bc4d02947cbe50928",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "props-description-qua-255",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A\",\"props\":{\"color\":\"aci:7\",\"description\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "14421eef46f378d4bbc36fc83ac5cfd86de027da5a140d5a0ae7b54a10ebb55b"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"14421eef46f378d4bbc36fc83ac5cfd86de027da5a140d5a0ae7b54a10ebb55b\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "862139f1248509a2ce15e9f097089d4317259401ae170573e75ce9e2602775d0"
+      }
+    ],
+    "root": "862139f1248509a2ce15e9f097089d4317259401ae170573e75ce9e2602775d0",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "khoa-la-o-bucket",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"extra\":1,\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "94bc19a25b949e32919bbe0146fa3cb54874be67ed73cbea1fe1163396a52f43"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"94bc19a25b949e32919bbe0146fa3cb54874be67ed73cbea1fe1163396a52f43\"]],\"name\":\"A\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "69cf7841ef27f2d1ea95830ab28e94c5bc4e0f9749aba892c1923f69708cd5f4"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"69cf7841ef27f2d1ea95830ab28e94c5bc4e0f9749aba892c1923f69708cd5f4\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "c7e52700a85b672cb4106c3697ac09d83173fba261643519783ffb0ee4a4fde1"
+      }
+    ],
+    "root": "c7e52700a85b672cb4106c3697ac09d83173fba261643519783ffb0ee4a4fde1",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "khoa-la-o-layer",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"extra\":1,\"name\":\"A\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "efc4acc79e92dbaad729d7327843b62af4e77ff5cf2ba229acc3ce67c0259c71"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"efc4acc79e92dbaad729d7327843b62af4e77ff5cf2ba229acc3ce67c0259c71\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "31864b88f1ca8c34082d30d97ed711b455dd0fcfc7debb3b2b61c5cf104c608d"
+      }
+    ],
+    "root": "31864b88f1ca8c34082d30d97ed711b455dd0fcfc7debb3b2b61c5cf104c608d",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "khoa-la-o-root",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"5d2f66744183f5140a028fc2a8d514fd5fc736e1b2ed195658b82b09606b1d06\"]],\"name\":\"A\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "b11ebd67fcd1d67bf120c63f715cf068e5ed5a993797a1e074f447be677050e2"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"extra\":1,\"layers\":[[\"A\",\"b11ebd67fcd1d67bf120c63f715cf068e5ed5a993797a1e074f447be677050e2\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "b5f2bc58b910ac272e11964869fb7a5295fc3c86eb01983dc6495866c9725e78"
+      }
+    ],
+    "root": "b5f2bc58b910ac272e11964869fb7a5295fc3c86eb01983dc6495866c9725e78",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "oid-khong-phai-uuid-v4",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-1d2a-9c55-0a1b2c3d4e5f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "c9bc51d8fd91fbc19214f3b44733539bcb5b2ee8bcdafd7b46212ad2d09712c7"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"c9bc51d8fd91fbc19214f3b44733539bcb5b2ee8bcdafd7b46212ad2d09712c7\"]],\"name\":\"A\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "8db5ddb1e8759a3d3c67fe4458e25bf9d177b0068767d659684479b0fb03be8c"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"8db5ddb1e8759a3d3c67fe4458e25bf9d177b0068767d659684479b0fb03be8c\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "83946b3044ab74be41250a379d5dfd9706ea0e7b7966828bca97663d483e6e4f"
+      }
+    ],
+    "root": "83946b3044ab74be41250a379d5dfd9706ea0e7b7966828bca97663d483e6e4f",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "hash-khong-phai-64-hex",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"objects\":[[\"3f2a9c10-7b1e-4d2a-9c55-0a1b2c3d4e5f\",\"zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz\"]],\"t\":\"bucket\",\"v\":1}",
+        "hash": "ff195f5e4261c5f856878374a96bd0f68cf80f72bc9901be989d3094293110be"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"ff195f5e4261c5f856878374a96bd0f68cf80f72bc9901be989d3094293110be\"]],\"name\":\"A\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "64ba145a66b063e06f66b0994d801b458f492338c35cde0a4afbff5195fab789"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"64ba145a66b063e06f66b0994d801b458f492338c35cde0a4afbff5195fab789\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "430816829d2f5a1d26c82ecaef806b7fff119cd101d601440597f106183ca0dc"
+      }
+    ],
+    "root": "430816829d2f5a1d26c82ecaef806b7fff119cd101d601440597f106183ca0dc",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "tham-chieu-sai-loai",
+    "objects": [
+      {
+        "kind": "blob",
+        "body": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Point\",\"v\":1}",
+        "hash": "816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"buckets\":[[\"3f\",\"816659fdb1c37b50d8e4e79e345ff04ac06c2d07893d66c2edb629f07d69d929\"]],\"name\":\"A\",\"props\":{\"color\":\"aci:7\",\"linetype\":\"continuous\",\"lineweight\":\"default\"},\"t\":\"layer\",\"v\":1}",
+        "hash": "132bd9afc2fceaee994fd1c49f03f96474e3ebc3b38e119ee96fb2d1422aa905"
+      },
+      {
+        "kind": "tree",
+        "body": "{\"layers\":[[\"A\",\"132bd9afc2fceaee994fd1c49f03f96474e3ebc3b38e119ee96fb2d1422aa905\"]],\"t\":\"root\",\"v\":1}",
+        "hash": "6d0c4818e20e2c7412139885247167778669c9ca3956ada5416a359d36b71e17"
+      }
+    ],
+    "root": "6d0c4818e20e2c7412139885247167778669c9ca3956ada5416a359d36b71e17",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_reference_kind"
+    }
+  },
+  {
+    "name": "commit-time-rac",
+    "objects": [
+      {
+        "kind": "commit",
+        "body": "{\"author\":{\"id\":12,\"name\":\"Thăm dò\"},\"message\":\"Hiện trạng 01/2020\",\"parents\":[],\"time\":\"khong-phai-thoi-gian\",\"tree\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"v\":1}",
+        "hash": "ff276571deb821aae11614babeef998ed0558157d10f344e084d45a86e2b7dc4"
+      }
+    ],
+    "root": "ff276571deb821aae11614babeef998ed0558157d10f344e084d45a86e2b7dc4",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "commit-time-ngay-gia",
+    "objects": [
+      {
+        "kind": "commit",
+        "body": "{\"author\":{\"id\":12,\"name\":\"Thăm dò\"},\"message\":\"Hiện trạng 01/2020\",\"parents\":[],\"time\":\"2026-02-30T09:00:00Z\",\"tree\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"v\":1}",
+        "hash": "bb768b4184009fbb30733c3287398d3f65c25e760b173e3afbeb39412dd0633d"
+      }
+    ],
+    "root": "bb768b4184009fbb30733c3287398d3f65c25e760b173e3afbeb39412dd0633d",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "commit-ba-cha",
+    "objects": [
+      {
+        "kind": "commit",
+        "body": "{\"author\":{\"id\":12,\"name\":\"Thăm dò\"},\"message\":\"Hiện trạng 01/2020\",\"parents\":[\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\"],\"time\":\"2026-10-16T09:00:00Z\",\"tree\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"v\":1}",
+        "hash": "343b7be6f0086574dcd63865fab0e2396ebef304d3ecc0737f2248b4c6a1c18d"
+      }
+    ],
+    "root": "343b7be6f0086574dcd63865fab0e2396ebef304d3ecc0737f2248b4c6a1c18d",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "commit-cha-trung",
+    "objects": [
+      {
+        "kind": "commit",
+        "body": "{\"author\":{\"id\":12,\"name\":\"Thăm dò\"},\"message\":\"Hiện trạng 01/2020\",\"parents\":[\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"],\"time\":\"2026-10-16T09:00:00Z\",\"tree\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"v\":1}",
+        "hash": "9f13b98fb708eb3a82e10bc974bcfc9030b89d88b91c0666fa3792b043fb5a71"
+      }
+    ],
+    "root": "9f13b98fb708eb3a82e10bc974bcfc9030b89d88b91c0666fa3792b043fb5a71",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "commit-message-rong",
+    "objects": [
+      {
+        "kind": "commit",
+        "body": "{\"author\":{\"id\":12,\"name\":\"Thăm dò\"},\"message\":\"\",\"parents\":[],\"time\":\"2026-10-16T09:00:00Z\",\"tree\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"v\":1}",
+        "hash": "1cfa19535e4eef2b31ac5918f28f33746f280a7fcf617a35da8712ac776ff545"
+      }
+    ],
+    "root": "1cfa19535e4eef2b31ac5918f28f33746f280a7fcf617a35da8712ac776ff545",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "commit-message-toan-khoang-trang",
+    "objects": [
+      {
+        "kind": "commit",
+        "body": "{\"author\":{\"id\":12,\"name\":\"Thăm dò\"},\"message\":\"   \",\"parents\":[],\"time\":\"2026-10-16T09:00:00Z\",\"tree\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"v\":1}",
+        "hash": "ded388403a53a9d9163d1488fb777383a41fd066d2c67f9473ef26d8e92ca348"
+      }
+    ],
+    "root": "ded388403a53a9d9163d1488fb777383a41fd066d2c67f9473ef26d8e92ca348",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "commit-author-id-am",
+    "objects": [
+      {
+        "kind": "commit",
+        "body": "{\"author\":{\"id\":-1,\"name\":\"X\"},\"message\":\"Hiện trạng 01/2020\",\"parents\":[],\"time\":\"2026-10-16T09:00:00Z\",\"tree\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"v\":1}",
+        "hash": "e05e1dac3b2d685ac85dafff712c28a44a4780fffc70244644b7b205cc0092fc"
+      }
+    ],
+    "root": "e05e1dac3b2d685ac85dafff712c28a44a4780fffc70244644b7b205cc0092fc",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "commit-author-id-0",
+    "objects": [
+      {
+        "kind": "commit",
+        "body": "{\"author\":{\"id\":0,\"name\":\"X\"},\"message\":\"Hiện trạng 01/2020\",\"parents\":[],\"time\":\"2026-10-16T09:00:00Z\",\"tree\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"v\":1}",
+        "hash": "067c5134d981cfc376ad0d046db05fc2895cc07810e86883ea865f64cd908452"
+      }
+    ],
+    "root": "067c5134d981cfc376ad0d046db05fc2895cc07810e86883ea865f64cd908452",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "commit-thieu-author-name",
+    "objects": [
+      {
+        "kind": "commit",
+        "body": "{\"author\":{\"id\":12},\"message\":\"Hiện trạng 01/2020\",\"parents\":[],\"time\":\"2026-10-16T09:00:00Z\",\"tree\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"v\":1}",
+        "hash": "e2e84e140bd0df65a986c14f171fbab478c1b48fd8225db2d76ba5b43727480e"
+      }
+    ],
+    "root": "e2e84e140bd0df65a986c14f171fbab478c1b48fd8225db2d76ba5b43727480e",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "commit-thieu-tree",
+    "objects": [
+      {
+        "kind": "commit",
+        "body": "{\"author\":{\"id\":12,\"name\":\"Thăm dò\"},\"message\":\"Hiện trạng 01/2020\",\"parents\":[],\"time\":\"2026-10-16T09:00:00Z\",\"v\":1}",
+        "hash": "5b2252a025735f9d7a2f53f05ca1a49103372e6e02d498f4a96da2b8ab9a49a7"
+      }
+    ],
+    "root": "5b2252a025735f9d7a2f53f05ca1a49103372e6e02d498f4a96da2b8ab9a49a7",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  },
+  {
+    "name": "commit-v-khong-phai-1",
+    "objects": [
+      {
+        "kind": "commit",
+        "body": "{\"author\":{\"id\":12,\"name\":\"Thăm dò\"},\"message\":\"Hiện trạng 01/2020\",\"parents\":[],\"time\":\"2026-10-16T09:00:00Z\",\"tree\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"v\":2}",
+        "hash": "342d59d3cdaf1876b174e0b373f184ade2c19d8cb0ccf795a48cc4bb83598fb5"
+      }
+    ],
+    "root": "342d59d3cdaf1876b174e0b373f184ade2c19d8cb0ccf795a48cc4bb83598fb5",
+    "error": {
+      "code": "bad_object",
+      "reason": "bad_schema"
+    }
+  }
+]

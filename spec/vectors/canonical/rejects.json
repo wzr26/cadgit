@@ -1,0 +1,410 @@
+[
+  {
+    "name": "circle-radius-null",
+    "in": {
+      "type": "Circle",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "radius": null
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "line-coordinate-null",
+    "in": {
+      "type": "Line",
+      "geom": {
+        "start": [
+          null,
+          0,
+          0
+        ],
+        "end": [
+          1,
+          1,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "line-coordinate-out-of-range",
+    "in": {
+      "type": "Line",
+      "geom": {
+        "start": [
+          10000000000,
+          0,
+          0
+        ],
+        "end": [
+          1,
+          1,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "number_out_of_range"
+  },
+  {
+    "name": "circle-radius-zero",
+    "in": {
+      "type": "Circle",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "radius": 0
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "circle-radius-negative",
+    "in": {
+      "type": "Circle",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "radius": -1
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "line-missing-end",
+    "in": {
+      "type": "Line",
+      "geom": {
+        "start": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "text-height-not-a-number",
+    "in": {
+      "type": "Text",
+      "geom": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "height": "x",
+        "rotation": 0,
+        "contents": "x",
+        "style": "standard"
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "ellipse-radius-ratio-zero",
+    "in": {
+      "type": "Ellipse",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "majorAxis": [
+          1,
+          0,
+          0
+        ],
+        "radiusRatio": 0,
+        "closed": true
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "ellipse-radius-ratio-too-big",
+    "in": {
+      "type": "Ellipse",
+      "geom": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "majorAxis": [
+          1,
+          0,
+          0
+        ],
+        "radiusRatio": 1.000000001,
+        "closed": true
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "mtext-attachment-zero",
+    "in": {
+      "type": "MText",
+      "geom": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "height": 1,
+        "rotation": 0,
+        "contents": "x",
+        "style": "standard",
+        "attachment": 0
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "mtext-attachment-ten",
+    "in": {
+      "type": "MText",
+      "geom": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "height": 1,
+        "rotation": 0,
+        "contents": "x",
+        "style": "standard",
+        "attachment": 10
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "invalid-color",
+    "in": {
+      "type": "Point",
+      "geom": {
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "xanh",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "invalid-lineweight",
+    "in": {
+      "type": "Point",
+      "geom": {
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "lw:212"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "unsupported-type",
+    "in": {
+      "type": "Hatch",
+      "layer": "NHA"
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "text-style-with-control-char",
+    "in": {
+      "type": "Text",
+      "geom": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "height": 1,
+        "rotation": 0,
+        "contents": "x",
+        "style": "a\u0007b"
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "text-halign-without-align-point",
+    "in": {
+      "type": "Text",
+      "geom": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "height": 1,
+        "rotation": 0,
+        "contents": "x",
+        "style": "standard",
+        "hAlign": 1
+      },
+      "props": {
+        "color": "bylayer",
+        "linetype": "bylayer",
+        "lineweight": "bylayer"
+      }
+    },
+    "error": "bad_object"
+  },
+  {
+    "name": "body-text-halign-without-align-point",
+    "in": "{\"geom\":{\"contents\":\"x\",\"hAlign\":1,\"height\":1000000,\"position\":[0,0,0],\"rotation\":0,\"style\":\"standard\"},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Text\",\"v\":1}",
+    "error": "bad_object"
+  },
+  {
+    "name": "body-text-align-point-without-halign",
+    "in": "{\"geom\":{\"alignPoint\":[0,0,0],\"contents\":\"x\",\"height\":1000000,\"position\":[0,0,0],\"rotation\":0,\"style\":\"standard\"},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Text\",\"v\":1}",
+    "error": "bad_object"
+  },
+  {
+    "name": "body-not-json",
+    "in": "{khong phai JSON",
+    "error": "not_canonical"
+  },
+  {
+    "name": "body-with-whitespace",
+    "in": "{\"a\": 1}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "body-with-negative-zero",
+    "in": "{\"a\":-0}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "body-with-non-integer",
+    "in": "{\"a\":1.5}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "body-with-null",
+    "in": "{\"a\":null}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "body-with-lone-surrogate",
+    "in": "{\"a\":\"\\ud800\"}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "body-with-duplicate-key",
+    "in": "{\"a\":1,\"a\":2}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "body-with-escaped-solidus",
+    "in": "{\"a\":\"\\/\"}",
+    "error": "not_canonical"
+  },
+  {
+    "name": "body-with-wrong-schema",
+    "in": "{\"geom\":{\"position\":[0,0,0]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Hatch\",\"v\":1}",
+    "error": "bad_object"
+  },
+  {
+    "name": "body-with-default-normal-present",
+    "in": "{\"geom\":{\"center\":[0,0,0],\"normal\":[0,0,1000000000],\"radius\":1000000},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Circle\",\"v\":1}",
+    "error": "bad_object"
+  },
+  {
+    "name": "body-with-default-elevation-present",
+    "in": "{\"geom\":{\"elevation\":0,\"vertices\":[[0,0,0]]},\"props\":{\"color\":\"bylayer\",\"linetype\":\"bylayer\",\"lineweight\":\"bylayer\"},\"type\":\"Polyline2d\",\"v\":1}",
+    "error": "bad_object"
+  }
+]

@@ -1,0 +1,15 @@
+# redocly.yaml — cấu hình lint cho spec/openapi.yaml
+# Chạy: npm run lint:api
+
+extends:
+  - recommended
+
+rules:
+  # URL dev hợp lệ (server chạy ở localhost:3400).
+  no-server-example.com: off
+  # Giấy phép chưa chọn (chủ dự án chưa quyết định).
+  info-license: off
+  info-license-strict: off
+  # Nhiều thao tác trả 200/204 là đủ; ép mỗi thao tác có 4xx là style, không phải hợp đồng.
+  operation-4xx-response: off
+

@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <RootNamespace>CadGit.Core</RootNamespace>
+    <AssemblyName>CadGit.Core</AssemblyName>
+    <!-- Bat nullable de chu thich ? co tac dung (tranh CS8632 khi dich
+         voi LangVersion 12 tu Directory.Build.props). -->
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+</Project>

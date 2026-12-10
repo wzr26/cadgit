@@ -1,0 +1,265 @@
+[
+  {
+    "name": "duong-thang",
+    "parents": {
+      "a": [],
+      "b": [
+        "a"
+      ],
+      "c": [
+        "b"
+      ]
+    },
+    "a": "b",
+    "b": "c",
+    "expected": "b"
+  },
+  {
+    "name": "re-nhanh-don-gian",
+    "parents": {
+      "a": [],
+      "b": [
+        "a"
+      ],
+      "c": [
+        "a"
+      ],
+      "d": [
+        "b"
+      ],
+      "e": [
+        "c"
+      ]
+    },
+    "a": "d",
+    "b": "e",
+    "expected": "a"
+  },
+  {
+    "name": "da-merge-mot-lan",
+    "parents": {
+      "a": [],
+      "b": [
+        "a"
+      ],
+      "c": [
+        "b"
+      ],
+      "d": [
+        "c"
+      ],
+      "e": [
+        "c"
+      ],
+      "m": [
+        "d",
+        "e"
+      ]
+    },
+    "a": "m",
+    "b": "d",
+    "expected": "d"
+  },
+  {
+    "name": "criss-cross",
+    "parents": {
+      "a": [],
+      "b": [
+        "a"
+      ],
+      "c": [
+        "a"
+      ],
+      "d": [
+        "b"
+      ],
+      "e": [
+        "c"
+      ],
+      "m1": [
+        "d",
+        "e"
+      ],
+      "m2": [
+        "e",
+        "d"
+      ]
+    },
+    "a": "m1",
+    "b": "m2",
+    "expected": "d"
+  },
+  {
+    "name": "hai-lich-su-khong-lien-quan",
+    "parents": {
+      "a": [],
+      "b": [
+        "a"
+      ],
+      "x": [],
+      "y": [
+        "x"
+      ]
+    },
+    "a": "b",
+    "b": "y",
+    "expected": null
+  },
+  {
+    "name": "a-la-to-tien-cua-b",
+    "parents": {
+      "a": [],
+      "b": [
+        "a"
+      ],
+      "c": [
+        "b"
+      ]
+    },
+    "a": "a",
+    "b": "c",
+    "expected": "a"
+  },
+  {
+    "name": "nhieu-nhanh",
+    "parents": {
+      "a": [],
+      "b": [
+        "a"
+      ],
+      "c": [
+        "a"
+      ],
+      "d": [
+        "b"
+      ],
+      "e": [
+        "c"
+      ],
+      "f": [
+        "d"
+      ],
+      "g": [
+        "e"
+      ]
+    },
+    "a": "f",
+    "b": "g",
+    "expected": "a"
+  },
+  {
+    "name": "merge-nhieu-lan",
+    "parents": {
+      "a": [],
+      "b": [
+        "a"
+      ],
+      "c": [
+        "b"
+      ],
+      "d": [
+        "c"
+      ],
+      "m1": [
+        "d"
+      ],
+      "m2": [
+        "m1",
+        "d"
+      ]
+    },
+    "a": "m2",
+    "b": "m1",
+    "expected": "m1"
+  },
+  {
+    "name": "cung-mot-commit",
+    "parents": {
+      "a": [],
+      "b": [
+        "a"
+      ]
+    },
+    "a": "b",
+    "b": "b",
+    "expected": "b"
+  },
+  {
+    "name": "chuoi-dai",
+    "parents": {
+      "a": [],
+      "b": [
+        "a"
+      ],
+      "c": [
+        "b"
+      ],
+      "d": [
+        "c"
+      ],
+      "e": [
+        "d"
+      ],
+      "f": [
+        "e"
+      ],
+      "g": [
+        "f"
+      ],
+      "h": [
+        "g"
+      ]
+    },
+    "a": "b",
+    "b": "h",
+    "expected": "b"
+  },
+  {
+    "name": "nhanh-cam-rai-chon-hash-nho",
+    "parents": {
+      "a": [],
+      "b": [
+        "a"
+      ],
+      "c": [
+        "a"
+      ],
+      "m1": [
+        "b",
+        "c"
+      ],
+      "m2": [
+        "c",
+        "b"
+      ]
+    },
+    "a": "m1",
+    "b": "m2",
+    "expected": "b"
+  },
+  {
+    "name": "merge-base-co-generation-cao-hon",
+    "parents": {
+      "a": [],
+      "b": [
+        "a"
+      ],
+      "c": [
+        "b"
+      ],
+      "d": [
+        "c"
+      ],
+      "e": [
+        "c"
+      ],
+      "m": [
+        "d",
+        "e"
+      ]
+    },
+    "a": "m",
+    "b": "e",
+    "expected": "e"
+  }
+]

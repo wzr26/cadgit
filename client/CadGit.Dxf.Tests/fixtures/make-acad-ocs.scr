@@ -1,0 +1,30 @@
+; Fixture `acad-ocs.dxf` (P8-05, B5): dung hoan toan bang AutoCAD 2024, khong
+; lay khung hay bat ky noi dung nao tu ban ve mau cua Autodesk.
+;
+; Chay bang accoreconsole tren ban ve trong do `cadgit init` tao ra
+; (xem make-acad-ocs.ps1 trong cung thu muc):
+;   accoreconsole.exe /s make-acad-ocs.scr /l en-US /i <blank.dxf>
+; Thu muc lam viec phai la thu muc nay de DXFOUT ghi ra acad-ocs.dxf.
+;
+; Bon entity, toa do 10/30 la OCS, 210 la phap tuyen:
+;   CIRCLE C1: OCS (4,3,0), r=2, n=(0,0,-1)   -> WCS (-4,3,0)
+;   ARC    A1: OCS (6,5,0), r=1.5, 0..90, n=(0,0,-1) -> WCS (-6,5,0)
+;   CIRCLE C2: OCS (2,1,0), r=2, n=(0.6,0,0.8) -> WCS (-0.8,2,0.6)
+;   ARC    A2: OCS (3,4,0), r=1, 0..90, n=(0.6,0,0.8) -> WCS (-3.2,3,2.4)
+; Toa do WCS tinh tay theo thuat toan truc tuy y cua AutoCAD (Ax = WyxN khi
+; |Nx|,|Ny| < 1/64, nguoc lai Ax = WzxN; Ay = NxAx).
+(setvar "CMDECHO" 0)
+(setvar "FILEDIA" 0)
+(setvar "OSMODE" 0)
+(setvar "EXPERT" 5)
+(setvar "INSUNITS" 1)
+(entmakex '((0 . "CIRCLE") (8 . "0") (10 4.0 3.0 0.0) (40 . 2.0) (210 0.0 0.0 -1.0)))
+; AutoLISP entmake nhan goc 50/51 bang RADIAN (khong phai do): 90 do = pi/2.
+(entmakex '((0 . "ARC") (8 . "0") (10 6.0 5.0 0.0) (40 . 1.5) (50 . 0.0) (51 . 1.5707963267948966) (210 0.0 0.0 -1.0)))
+(entmakex '((0 . "CIRCLE") (8 . "0") (10 2.0 1.0 0.0) (40 . 2.0) (210 0.6 0.0 0.8)))
+(entmakex '((0 . "ARC") (8 . "0") (10 3.0 4.0 0.0) (40 . 1.0) (50 . 0.0) (51 . 1.5707963267948966) (210 0.6 0.0 0.8)))
+(command "_.ZOOM" "_E")
+_.DXFOUT "acad-ocs.dxf"
+16
+_.QUIT
+_Y

@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <RootNamespace>CadGit.AutoCAD</RootNamespace>
+    <AssemblyName>CadGit.AutoCAD</AssemblyName>
+    <Version>0.1.0</Version>
+    <!-- Plugin nạp trong AutoCAD: AnyCPU (AutoCAD 2021-2024 là x64, nhưng
+         assembly managed AnyCPU nạp được; không đặt PlatformTarget x86). -->
+    <Platforms>AnyCPU</Platforms>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>12</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AnalysisLevel>latest</AnalysisLevel>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- AutoCAD.NET 24.0.0: API AutoCAD 2021-2024 (.NET Framework 4.8).
+         ExcludeAssets=runtime: DLL của Autodesk KHÔNG copy vào output,
+         KHÔNG commit (AutoCAD đã nạp sẵn đúng bản của nó). -->
+    <PackageReference Include="AutoCAD.NET" Version="24.0.0" ExcludeAssets="runtime" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="All" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CadGit.Core\CadGit.Core.csproj" />
+    <ProjectReference Include="..\CadGit.AutoCAD.Mapping\CadGit.AutoCAD.Mapping.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Framework assemblies không có sẵn mặc định trong SDK-style net48. -->
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Security" />
+    <!-- WPF Dispatcher cho bộ dò ngoại lệ không bắt (P5-08). -->
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+
+</Project>

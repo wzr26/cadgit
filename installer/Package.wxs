@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Goi MSI cho plugin AutoCAD cadgit (P9-05).
+  - Cai theo nguoi dung (Scope="perUser", khong can quyen quan tri).
+  - MajorUpgrade: cai ban moi de ban cu; go sach trong "Apps & features".
+  - UpgradeCode KHONG BAO GIO DOI: {C539ED88-AB4D-4E92-9F64-D5648A9EF179}.
+  - KHONG dong goi DLL cua Autodesk (AcMgd, AcCoreMgd, AcDbMgd...): chi 4 file
+    duoi day, khop dau ra cua scripts/package-plugin.ps1 (co kiem tra trong script).
+-->
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="cadgit" Language="1033" Version="$(var.ProductVersion)" Manufacturer="cadgit" UpgradeCode="{C539ED88-AB4D-4E92-9F64-D5648A9EF179}" Scope="perUser">
+    <MajorUpgrade DowngradeErrorMessage="Da cai ban moi hon cua cadgit." />
+    <Media Id="1" Cabinet="cadgit.cab" EmbedCab="yes" />
+    <Property Id="ARPURLINFOABOUT" Value="https://github.com/imninh/cadgit_v2" />
+    <StandardDirectory Id="AppDataFolder">
+      <Directory Id="AutodeskDir" Name="Autodesk">
+        <Directory Id="PluginsDir" Name="ApplicationPlugins">
+          <Directory Id="BundleDir" Name="cadgit.bundle">
+            <Component Id="CmpPackageContents" Guid="{2E2F24F4-1ED8-42F9-9DEE-C9BDC2505818}" Bitness="always64">
+              <File Source="cadgit.bundle\PackageContents.xml" />
+            </Component>
+            <Directory Id="ContentsDir" Name="Contents">
+              <Component Id="CmpAutoCAD" Guid="{3129EF84-4DEB-4C0D-8E1F-CE2D5B362A2D}" Bitness="always64">
+                <File Source="cadgit.bundle\Contents\CadGit.AutoCAD.dll" />
+              </Component>
+              <Component Id="CmpCore" Guid="{6BD9D351-F4A7-4837-8FB6-96FA8BC55BFA}" Bitness="always64">
+                <File Source="cadgit.bundle\Contents\CadGit.Core.dll" />
+              </Component>
+              <Component Id="CmpNewtonsoft" Guid="{17A66ADD-4AFE-44D4-AD4E-76BBFA680736}" Bitness="always64">
+                <File Source="cadgit.bundle\Contents\Newtonsoft.Json.dll" />
+              </Component>
+            </Directory>
+          </Directory>
+        </Directory>
+      </Directory>
+    </StandardDirectory>
+    <Feature Id="Main">
+      <ComponentRef Id="CmpPackageContents" />
+      <ComponentRef Id="CmpAutoCAD" />
+      <ComponentRef Id="CmpCore" />
+      <ComponentRef Id="CmpNewtonsoft" />
+    </Feature>
+  </Package>
+</Wix>
