@@ -6,7 +6,8 @@ import {Box, Button, Heading, Text, TextInput} from '@primer/react';
 
 import {api, ApiError, type DisplayFeature, type FeatureCollection} from '../api/client';
 import {useBranches, useFeatures, useLayers, useRepo} from '../api/queries';
-import {MapView} from '../components/MapView';
+import {MapView, type SelectedObject} from '../components/MapView';
+import {ObjectPanel} from '../components/ObjectPanel';
 import {repoGeoref} from '../components/BasemapToggle';
 import {LoadingState, ErrorState, NoAccessState} from '../components/states';
 
@@ -52,11 +53,12 @@ export function MapViewerPage() {
   const [mode, setMode] = useState<'raster' | 'vector-tile'>(() => basemapOn ? 'vector-tile' : 'raster');
   const [colors, setColors] = useState<Record<string, string>>({});
   const [fit, setFit] = useState(0);
+  const [selected, setSelected] = useState<SelectedObject | null>(null);
 
   useEffect(() => {
     if (mode === 'vector-tile' && !basemapOn) setMode('raster');
   }, [mode, basemapOn]);
-  useEffect(() => setEnabledLayers(null), [owner, repoName, ref]);
+  useEffect(() => {setEnabledLayers(null); setSelected(null);}, [owner, repoName, ref]);
 
   if (repoQuery.isLoading || branchesQuery.isLoading) return <LoadingState label="Loading map…" />;
   if (repoQuery.isError) {
@@ -84,12 +86,14 @@ export function MapViewerPage() {
         </select></label>
         {basemapOn ? <Text sx={{color: 'fg.muted'}}>OpenStreetMap basemap enabled</Text> : <Text sx={{color: 'fg.muted'}}>Set repository georeferencing to enable map tiles.</Text>}
         <Button onClick={() => setFit(value => value + 1)}>Fit drawing</Button>
+        <Button onClick={() => {window.location.href = `/viewer/${encodeURIComponent(owner)}/${encodeURIComponent(repoName)}/styles?ref=${encodeURIComponent(ref)}`;}}>Styles</Button>
       </Box>
       <Box sx={{display: 'grid', gridTemplateColumns: ['1fr', '1fr', 'minmax(0, 1fr) 280px'], gap: 3}}>
         <Box>
           {featuresQuery.isError || (basemapOn && wgsQuery.isError) ? <ErrorState message="Could not load map features." onRetry={() => {void featuresQuery.refetch(); void wgsQuery.refetch();}} /> :
-            <MapView layers={layers} features={features} visible={visible} selectedOid={null} hoveredOid={null} dark={false} onSelect={() => undefined} onHover={() => undefined} mapRef={mapRef} fitSignal={fit} basemapOn={basemapOn} georef={georef} displayMode={mode} colorOverrides={colors} mvtUrl={tileUrl} rasterUrl={basemapOn ? `/api/v1/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repoName)}/raster/{z}/{x}/{y}.png?ref=${encodeURIComponent(ref)}&colors=${encodeURIComponent(JSON.stringify(colors))}` : undefined} />}
+            <MapView layers={layers} features={features} visible={visible} selectedOid={selected?.oid ?? null} hoveredOid={null} dark={false} onSelect={setSelected} onHover={() => undefined} mapRef={mapRef} fitSignal={fit} basemapOn={basemapOn} georef={georef} displayMode={mode} colorOverrides={colors} mvtUrl={tileUrl} rasterUrl={basemapOn ? `/api/v1/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repoName)}/raster/{z}/{x}/{y}.png?ref=${encodeURIComponent(ref)}&colors=${encodeURIComponent(JSON.stringify(colors))}` : undefined} />}
           <Text sx={{fontSize: 0, color: 'fg.muted', mt: 2}}>© OpenStreetMap contributors · Read-only view</Text>
+          {selected !== null ? <ObjectPanel info={selected} owner={owner} repo={repoName} onClose={() => setSelected(null)} /> : null}
         </Box>
         <Box sx={{border: 1, borderColor: 'border.default', borderRadius: 2, p: 3}}>
           <Heading as="h2" sx={{fontSize: 2, mb: 2}}>Layers and styling</Heading>

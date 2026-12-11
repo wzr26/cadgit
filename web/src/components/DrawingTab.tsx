@@ -24,6 +24,7 @@ import {LAYER_COLOR_TOKENS, layerDisplayColor} from '../lib/layerColor';
 import {buildObjectRows, type ObjectRow} from '../lib/objectList';
 import {shortBranchName} from '../lib/modelProjection';
 import {useColorMode} from '../theme/ColorMode';
+import {readMapStyles, writeMapStyles, simplificationTolerance} from '../lib/mapStyles';
 
 const WRITABLE = new Set(['write', 'maintain', 'admin']);
 const LEGEND_LIMIT = 12;
@@ -86,7 +87,9 @@ export function DrawingTab({
   const [fitKey, setFitKey] = useState(0);
   const [displayMode, setDisplayMode] = useState<'raster' | 'vector-tile'>('raster');
   const [styleLayer, setStyleLayer] = useState('');
-  const [colorOverrides, setColorOverrides] = useState<Record<string, string>>({});
+  const [colorOverrides, setColorOverrides] = useState<Record<string, string>>(() => Object.fromEntries(Object.entries(readMapStyles(owner, repo.name).layers).map(([key, style]) => [key, style.color])));
+  const [opacityOverrides, setOpacityOverrides] = useState<Record<string, number>>(() => Object.fromEntries(Object.entries(readMapStyles(owner, repo.name).layers).map(([key, style]) => [key, style.opacity])));
+  const [mapStylePrefs] = useState(() => readMapStyles(owner, repo.name));
 
   // Đổi nhánh thì bỏ chọn/solo, hiện lại đủ layer, xóa lọc.
   useEffect(() => {
@@ -417,6 +420,9 @@ export function DrawingTab({
                 <Link href={`${window.location.protocol}//${window.location.hostname}:3100/viewer/${encodeURIComponent(owner)}/${encodeURIComponent(repo.name)}?ref=${encodeURIComponent(resolvedBranch)}`} target="_blank" rel="noreferrer">
                   Open map viewer
                 </Link>
+                <Link as={RouterLink} to={`/${encodeURIComponent(owner)}/${encodeURIComponent(repo.name)}/map-styles?ref=${encodeURIComponent(resolvedBranch)}`}>
+                  Styles
+                </Link>
                 <Button
                   size="small"
                   variant="invisible"
@@ -451,6 +457,9 @@ export function DrawingTab({
                     flaggedOids={flaggedOids}
                     displayMode={displayMode}
                     colorOverrides={colorOverrides}
+                    opacityOverrides={opacityOverrides}
+                    simplifyTolerance={simplificationTolerance(mapStylePrefs.simplification)}
+                    showLabels={mapStylePrefs.showLabels}
                     mvtUrl={activeBasemap ? `/api/v1/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo.name)}/tiles/{z}/{x}/{y}.mvt?ref=${encodeURIComponent(resolvedBranch)}` : undefined}
                     rasterUrl={activeBasemap ? `/api/v1/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo.name)}/raster/{z}/{x}/{y}.png?ref=${encodeURIComponent(resolvedBranch)}&colors=${encodeURIComponent(JSON.stringify(colorOverrides))}` : undefined}
                   />

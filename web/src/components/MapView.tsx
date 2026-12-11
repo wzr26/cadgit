@@ -16,6 +16,7 @@ import TileLayer from 'ol/layer/Tile';
 import VectorSource from 'ol/source/Vector';
 import VectorTileSource from 'ol/source/VectorTile';
 import XYZ from 'ol/source/XYZ';
+import {Style, Text as OlText} from 'ol/style';
 
 import type {DisplayFeature, LayerSummary} from '../api/client';
 import {FIT_MAX_ZOOM, MODEL_PROJECTION, fitTargetOf, mergeExtents, toOlExtent} from '../lib/modelProjection';
@@ -160,6 +161,9 @@ export function MapView({
   colorOverrides = {},
   mvtUrl,
   rasterUrl,
+  opacityOverrides = {},
+  simplifyTolerance = 0,
+  showLabels = false,
 }: {
   layers: LayerSummary[];
   features: DisplayFeature[];
@@ -185,6 +189,9 @@ export function MapView({
   colorOverrides?: Readonly<Record<string, string>>;
   mvtUrl?: string;
   rasterUrl?: string;
+  opacityOverrides?: Readonly<Record<string, number>>;
+  simplifyTolerance?: number;
+  showLabels?: boolean;
 }) {
   const useBasemap = basemapOn === true && georef !== null && georef !== undefined;
   const lastBasemapRef = useRef(false);
@@ -493,7 +500,19 @@ export function MapView({
           const key = typeof props.layer === 'string' ? props.layer : '';
           if (!visibleRef.current.has(key)) return undefined;
           const stroke = colorOverridesRef.current[key] ?? css.get(key) ?? FALLBACK_STROKE;
-          return makeFeatureStyle({stroke, dash: undefined, closed: false});
+          const alpha = opacityOverrides[key] ?? 1;
+          const rgba = /^#([0-9a-f]{6})$/i.exec(stroke);
+          const paint = rgba ? `rgba(${parseInt(rgba[1]!.slice(0,2),16)},${parseInt(rgba[1]!.slice(2,4),16)},${parseInt(rgba[1]!.slice(4,6),16)},${alpha})` : stroke;
+          const geometry = feature.getGeometry();
+          const styles = makeFeatureStyle({stroke: paint, dash: undefined, closed: false}).map(style => {
+            const copy = style.clone();
+            if (geometry && simplifyTolerance > 0 && 'simplify' in geometry && typeof geometry.simplify === 'function') {
+              copy.setGeometry(geometry.simplify(simplifyTolerance));
+            }
+            return copy;
+          });
+          if (showLabels) styles.push(new Style({text: new OlText({text: String(props.oid ?? '').slice(0, 8), overflow: true, font: '10px sans-serif', fill: undefined})}));
+          return styles;
         },
       });
       tiles.set('cadgitTileLayer', true);
@@ -520,7 +539,7 @@ export function MapView({
     drawHighlights();
     // Cố ý không phụ thuộc `visible`/`selectedOid`/`hoveredOid`/`dark`: các
     // thay đổi đó chỉ cập nhật lớp phủ/style, không nạp lại feature.
-  }, [byLayer, layers, mapRef, useBasemap, displayMode, mvtUrl, rasterUrl]);
+  }, [byLayer, layers, mapRef, useBasemap, displayMode, mvtUrl, rasterUrl, opacityOverrides, simplifyTolerance, showLabels]);
 
   // Bật/tắt layer, đổi sáng/tối: vẽ lại toàn bộ style của layer.
   // Đổi sáng/tối thì tính lại màu (CSS var của theme đã khác).

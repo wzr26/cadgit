@@ -74,7 +74,9 @@ export function readRoutes(pool: Pool, options: RouteOptions): Router {
   router.get(
     '/repos/:owner/:repo/raster/:z/:x/:y.png',
     authenticateOptional(pool),
-    anonymousRateLimit(options.anonRateLimitPerMinute),
+    // A single map view requests many XYZ tiles at once; the general API limit
+    // (120/minute) can otherwise intermittently blank public tile layers.
+    anonymousRateLimit(Math.max(options.anonRateLimitPerMinute, 1200)),
     repoAccess(pool, 'read'),
     async (req: RepoRequest, res: Response) => {
       const repo = req.repo;
@@ -127,7 +129,7 @@ export function readRoutes(pool: Pool, options: RouteOptions): Router {
   router.get(
     '/repos/:owner/:repo/tiles/:z/:x/:y.mvt',
     authenticateOptional(pool),
-    anonymousRateLimit(options.anonRateLimitPerMinute),
+    anonymousRateLimit(Math.max(options.anonRateLimitPerMinute, 1200)),
     repoAccess(pool, 'read'),
     async (req: RepoRequest, res: Response) => {
       const repo = req.repo;

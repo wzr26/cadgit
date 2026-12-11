@@ -41,6 +41,7 @@ import {OrgTeamPage, OrgTeamsPage} from './pages/org/OrgTeams';
 import {ProfilePage} from './pages/ProfilePage';
 import {RepoPage} from './pages/RepoPage';
 import {MapViewerLandingPage, MapViewerPage} from './pages/MapViewerPage';
+import {MapStylesPage} from './pages/MapStylesPage';
 
 function OrgShellWrap({tab, children}: {tab: 'repos' | 'people' | 'teams' | 'settings'; children: React.ReactNode}) {
   return <OrgShell tab={tab}>{children}</OrgShell>;
@@ -60,6 +61,7 @@ function HomePage() {
 }
 
 export const appRoutes = [
+  {path: '/viewer/:owner/:repo/styles', element: <MapStylesPage />},
   {path: '/viewer/:owner/:repo', element: <MapViewerPage />},
   {
     element: <Shell />,
@@ -91,6 +93,7 @@ export const appRoutes = [
       // repo private mà không có quyền thì server trả 404.
       {path: '/:owner/:repo', element: <RepoPage />},
       {path: '/:owner/:repo/tree/:branch', element: <RepoPage />},
+      {path: '/:owner/:repo/map-styles', element: <MapStylesPage />},
       {path: '/:owner/:repo/commits/:branch', element: <CommitsPage />},
       {path: '/:owner/:repo/commit/:hash', element: <CommitPage />},
       {path: '/:owner/:repo/branches', element: <BranchesPage />},
