@@ -164,6 +164,8 @@ export function MapView({
   opacityOverrides = {},
   simplifyTolerance = 0,
   showLabels = false,
+  showRasterTiles,
+  showVectorTiles,
 }: {
   layers: LayerSummary[];
   features: DisplayFeature[];
@@ -192,8 +194,12 @@ export function MapView({
   opacityOverrides?: Readonly<Record<string, number>>;
   simplifyTolerance?: number;
   showLabels?: boolean;
+  showRasterTiles?: boolean;
+  showVectorTiles?: boolean;
 }) {
   const useBasemap = basemapOn === true && georef !== null && georef !== undefined;
+  const rasterTilesOn = showRasterTiles ?? displayMode === 'raster';
+  const vectorTilesOn = showVectorTiles ?? displayMode === 'vector-tile';
   const lastBasemapRef = useRef(false);
   const loadedOnceRef = useRef(false);
   const containerRef = useRef<HTMLDivElement | null>(null);
@@ -443,7 +449,7 @@ export function MapView({
       const source = new VectorSource({features: read});
       const vectorOptions = {
         source,
-        visible: visible.has(layer.key) && displayMode !== 'vector-tile' && !(displayMode === 'raster' && rasterUrl !== undefined),
+        visible: visible.has(layer.key) && !vectorTilesOn && !(rasterTilesOn && rasterUrl !== undefined),
         style: (feature: FeatureLike) => {
           const props = feature.getProperties() as Record<string, unknown>;
           const key = typeof props.layer === 'string' ? props.layer : '';
@@ -459,7 +465,7 @@ export function MapView({
           return makeFeatureStyle({stroke: baseStroke, dash, closed});
         },
       };
-      const vector = displayMode === 'raster'
+      const vector = displayMode === 'raster' && rasterUrl === undefined
         ? new VectorImageLayer(vectorOptions)
         : new VectorLayer(vectorOptions);
       vector.set('cadgitLayer', layer.key);
@@ -487,24 +493,26 @@ export function MapView({
         });
       }
     }
-    if (displayMode === 'raster' && rasterUrl !== undefined) {
+    if (rasterTilesOn && rasterUrl !== undefined) {
       const raster = new TileLayer({source: new XYZ({url: rasterUrl, maxZoom: 22, transition: 0})});
       raster.set('cadgitRasterTileLayer', true);
       map.addLayer(raster);
     }
-    if (displayMode === 'vector-tile' && mvtUrl !== undefined) {
+    if (vectorTilesOn && mvtUrl !== undefined) {
       const tiles = new VectorTileLayer({
         source: new VectorTileSource({format: new MVT(), url: mvtUrl}),
         style: feature => {
           const props = feature.getProperties() as Record<string, unknown>;
-          const key = typeof props.layer === 'string' ? props.layer : '';
-          if (!visibleRef.current.has(key)) return undefined;
+          // PostGIS MVT exposes layer metadata as `layer_key`; accept legacy `layer`
+          // too. Unknown metadata must not make the feature disappear entirely.
+          const key = typeof props.layer_key === 'string'
+            ? props.layer_key
+            : typeof props.layer === 'string' ? props.layer : '';
+          if (key !== '' && !visibleRef.current.has(key)) return undefined;
           const stroke = colorOverridesRef.current[key] ?? css.get(key) ?? FALLBACK_STROKE;
           const alpha = opacityOverrides[key] ?? 1;
-          const rgba = /^#([0-9a-f]{6})$/i.exec(stroke);
-          const paint = rgba ? `rgba(${parseInt(rgba[1]!.slice(0,2),16)},${parseInt(rgba[1]!.slice(2,4),16)},${parseInt(rgba[1]!.slice(4,6),16)},${alpha})` : stroke;
           const geometry = feature.getGeometry();
-          const styles = makeFeatureStyle({stroke: paint, dash: undefined, closed: false}).map(style => {
+          const styles = makeFeatureStyle({stroke, opacity: alpha, dash: undefined, closed: false}).map(style => {
             const copy = style.clone();
             if (geometry && simplifyTolerance > 0 && 'simplify' in geometry && typeof geometry.simplify === 'function') {
               copy.setGeometry(geometry.simplify(simplifyTolerance));
@@ -539,7 +547,7 @@ export function MapView({
     drawHighlights();
     // Cố ý không phụ thuộc `visible`/`selectedOid`/`hoveredOid`/`dark`: các
     // thay đổi đó chỉ cập nhật lớp phủ/style, không nạp lại feature.
-  }, [byLayer, layers, mapRef, useBasemap, displayMode, mvtUrl, rasterUrl, opacityOverrides, simplifyTolerance, showLabels]);
+  }, [byLayer, layers, mapRef, useBasemap, displayMode, mvtUrl, rasterUrl, opacityOverrides, simplifyTolerance, showLabels, rasterTilesOn, vectorTilesOn]);
 
   // Bật/tắt layer, đổi sáng/tối: vẽ lại toàn bộ style của layer.
   // Đổi sáng/tối thì tính lại màu (CSS var của theme đã khác).

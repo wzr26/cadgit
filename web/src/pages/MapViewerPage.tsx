@@ -9,6 +9,7 @@ import {useBranches, useFeatures, useLayers, useRepo} from '../api/queries';
 import {MapView, type SelectedObject} from '../components/MapView';
 import {ObjectPanel} from '../components/ObjectPanel';
 import {repoGeoref} from '../components/BasemapToggle';
+import {readMapStyles, simplificationTolerance} from '../lib/mapStyles';
 import {LoadingState, ErrorState, NoAccessState} from '../components/states';
 
 export function MapViewerLandingPage() {
@@ -50,14 +51,15 @@ export function MapViewerPage() {
   const [enabledLayers, setEnabledLayers] = useState<Set<string> | null>(null);
   const visible = useMemo(() => enabledLayers ?? new Set(layers.map(layer => layer.key)), [enabledLayers, layers]);
   const mapRef = useRef<OlMap | null>(null);
-  const [mode, setMode] = useState<'raster' | 'vector-tile'>(() => basemapOn ? 'vector-tile' : 'raster');
-  const [colors, setColors] = useState<Record<string, string>>({});
+  const [showRasterTiles, setShowRasterTiles] = useState(true);
+  const [showVectorTiles, setShowVectorTiles] = useState(false);
+  const [mapStyles] = useState(() => readMapStyles(owner, repoName));
+  const colors = useMemo(() => Object.fromEntries(Object.entries(mapStyles.mvtLayers).map(([key, style]) => [key, style.color])), [mapStyles]);
+  const opacities = useMemo(() => Object.fromEntries(Object.entries(mapStyles.mvtLayers).map(([key, style]) => [key, style.opacity])), [mapStyles]);
   const [fit, setFit] = useState(0);
   const [selected, setSelected] = useState<SelectedObject | null>(null);
 
-  useEffect(() => {
-    if (mode === 'vector-tile' && !basemapOn) setMode('raster');
-  }, [mode, basemapOn]);
+  useEffect(() => {if (!basemapOn) {setShowRasterTiles(false); setShowVectorTiles(false);}}, [basemapOn]);
   useEffect(() => {setEnabledLayers(null); setSelected(null);}, [owner, repoName, ref]);
 
   if (repoQuery.isLoading || branchesQuery.isLoading) return <LoadingState label="Loading map…" />;
@@ -80,10 +82,8 @@ export function MapViewerPage() {
         <label>Branch <select value={ref} onChange={event => setSearch({ref: event.target.value})}>
           {branches.map(branch => <option key={branch.name} value={branch.name}>{branch.name}</option>)}
         </select></label>
-        <label>Rendering <select value={mode} onChange={event => setMode(event.target.value as typeof mode)}>
-          <option value="raster" disabled={!basemapOn}>Raster tiles (PNG)</option>
-          <option value="vector-tile" disabled={!basemapOn}>Vector tiles</option>
-        </select></label>
+        <label><input type="checkbox" checked={showRasterTiles} disabled={!basemapOn} onChange={event => setShowRasterTiles(event.target.checked)} /> Raster tiles (PNG)</label>
+        <label><input type="checkbox" checked={showVectorTiles} disabled={!basemapOn} onChange={event => setShowVectorTiles(event.target.checked)} /> Vector tiles (MVT)</label>
         {basemapOn ? <Text sx={{color: 'fg.muted'}}>OpenStreetMap basemap enabled</Text> : <Text sx={{color: 'fg.muted'}}>Set repository georeferencing to enable map tiles.</Text>}
         <Button onClick={() => setFit(value => value + 1)}>Fit drawing</Button>
         <Button onClick={() => {window.location.href = `/viewer/${encodeURIComponent(owner)}/${encodeURIComponent(repoName)}/styles?ref=${encodeURIComponent(ref)}`;}}>Styles</Button>
@@ -91,7 +91,7 @@ export function MapViewerPage() {
       <Box sx={{display: 'grid', gridTemplateColumns: ['1fr', '1fr', 'minmax(0, 1fr) 280px'], gap: 3}}>
         <Box>
           {featuresQuery.isError || (basemapOn && wgsQuery.isError) ? <ErrorState message="Could not load map features." onRetry={() => {void featuresQuery.refetch(); void wgsQuery.refetch();}} /> :
-            <MapView layers={layers} features={features} visible={visible} selectedOid={selected?.oid ?? null} hoveredOid={null} dark={false} onSelect={setSelected} onHover={() => undefined} mapRef={mapRef} fitSignal={fit} basemapOn={basemapOn} georef={georef} displayMode={mode} colorOverrides={colors} mvtUrl={tileUrl} rasterUrl={basemapOn ? `/api/v1/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repoName)}/raster/{z}/{x}/{y}.png?ref=${encodeURIComponent(ref)}&colors=${encodeURIComponent(JSON.stringify(colors))}` : undefined} />}
+            <MapView layers={layers} features={features} visible={visible} selectedOid={selected?.oid ?? null} hoveredOid={null} dark={false} onSelect={setSelected} onHover={() => undefined} mapRef={mapRef} fitSignal={fit} basemapOn={basemapOn} georef={georef} displayMode="vector" colorOverrides={colors} opacityOverrides={opacities} simplifyTolerance={simplificationTolerance(mapStyles.simplification)} showLabels={mapStyles.showLabels} showRasterTiles={showRasterTiles} showVectorTiles={showVectorTiles} mvtUrl={tileUrl} rasterUrl={basemapOn ? `/api/v1/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repoName)}/raster/{z}/{x}/{y}.png?ref=${encodeURIComponent(ref)}&colors=${encodeURIComponent(JSON.stringify(Object.fromEntries(Object.entries(mapStyles.rasterLayers).map(([key, value]) => [key, value.color]))))}&opacities=${encodeURIComponent(JSON.stringify(Object.fromEntries(Object.entries(mapStyles.rasterLayers).map(([key, value]) => [key, value.opacity]))))}` : undefined} />}
           <Text sx={{fontSize: 0, color: 'fg.muted', mt: 2}}>© OpenStreetMap contributors · Read-only view</Text>
           {selected !== null ? <ObjectPanel info={selected} owner={owner} repo={repoName} onClose={() => setSelected(null)} /> : null}
         </Box>
@@ -100,7 +100,6 @@ export function MapViewerPage() {
           {layers.map(layer => <Box key={layer.key} sx={{display: 'flex', alignItems: 'center', gap: 2, py: 2, borderBottom: 1, borderColor: 'border.muted'}}>
             <input type="checkbox" aria-label={`Show ${layer.name}`} checked={visible.has(layer.key)} onChange={event => setEnabledLayers(previous => {const next = new Set(previous ?? layers.map(item => item.key)); if (event.target.checked) next.add(layer.key); else next.delete(layer.key); return next;})} />
             <Text sx={{flexGrow: 1}}>{layer.name}</Text>
-            <input aria-label={`${layer.name} color`} type="color" value={colors[layer.key] ?? '#3388ff'} onChange={event => setColors(previous => ({...previous, [layer.key]: event.target.value}))} />
           </Box>)}
           <Text sx={{display: 'block', color: 'fg.muted', fontSize: 0, mt: 3}}>Color changes apply to this map view.</Text>
           <Button variant="invisible" sx={{mt: 3}} onClick={() => {window.location.href = `${viewerOrigin}/${encodeURIComponent(owner)}/${encodeURIComponent(repoName)}`;}}>Open repository</Button>

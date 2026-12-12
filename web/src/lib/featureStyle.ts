@@ -87,6 +87,7 @@ export interface FeatureStyleOptions {
   closed: boolean;
   width?: number;
   selected?: boolean;
+  opacity?: number;
 }
 
 const styleCache = new Map<string, Style[]>();
@@ -104,14 +105,25 @@ export function makeFeatureStyle(options: FeatureStyleOptions): Style[] {
     options.closed ? 'c' : 'o',
     String(width),
     options.selected === true ? 's' : '',
+    String(options.opacity ?? 1),
   ].join('|');
   const cached = styleCache.get(key);
   if (cached !== undefined) return cached;
 
+  const opacity = Math.max(0, Math.min(1, options.opacity ?? 1));
+  const alphaColor = (color: string): string => {
+    if (color.startsWith('rgba(')) {
+      const values = color.slice(5, -1).split(',');
+      return `rgba(${values[0]},${values[1]},${values[2]},${Number(values[3] ?? 1) * opacity})`;
+    }
+    if (color.startsWith('rgb(')) return color.replace(/^rgb\((.*)\)$/, `rgba($1,${opacity})`);
+    if (/^#[0-9a-f]{6}$/i.test(color)) return `rgba(${parseInt(color.slice(1, 3), 16)},${parseInt(color.slice(3, 5), 16)},${parseInt(color.slice(5, 7), 16)},${opacity})`;
+    return color;
+  };
   const casing = (color: string, extra: number) =>
     new Style({
       stroke: new Stroke({
-        color,
+        color: alphaColor(color),
         width: width + extra,
         lineDash: options.dash,
         lineCap: 'round',
@@ -123,13 +135,13 @@ export function makeFeatureStyle(options: FeatureStyleOptions): Style[] {
     casing('rgba(255, 255, 255, 0.96)', 2),
     new Style({
       stroke: new Stroke({
-        color: options.stroke,
+        color: alphaColor(options.stroke),
         width,
         lineDash: options.dash,
         lineCap: 'round',
         lineJoin: 'round',
       }),
-      fill: options.closed ? new Fill({color: `${options.stroke}33`}) : undefined,
+      fill: options.closed ? new Fill({color: alphaColor(options.stroke)}) : undefined,
     }),
   ];
   styleCache.set(key, styles);

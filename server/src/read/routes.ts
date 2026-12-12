@@ -98,6 +98,13 @@ export function readRoutes(pool: Pool, options: RouteOptions): Router {
           colors = Object.fromEntries(Object.entries(parsed).filter((entry): entry is [string, string] => typeof entry[1] === 'string' && /^#[0-9a-f]{6}$/i.test(entry[1])).slice(0, 100));
         }
       } catch { /* Invalid optional style input falls back to the default color. */ }
+      let opacities: Record<string, number> = {};
+      try {
+        const parsed: unknown = JSON.parse(typeof req.query.opacities === 'string' ? req.query.opacities : '{}');
+        if (typeof parsed === 'object' && parsed !== null && !Array.isArray(parsed)) {
+          opacities = Object.fromEntries(Object.entries(parsed).filter((entry): entry is [string, number] => typeof entry[1] === 'number' && Number.isFinite(entry[1])).map(([layer, value]) => [layer, Math.max(0, Math.min(1, value))]).slice(0, 100));
+        }
+      } catch { /* Invalid optional opacity falls back to full opacity. */ }
 
       const world = 20037508.342789244;
       const span = world * 2 / (2 ** z);
@@ -118,7 +125,7 @@ export function readRoutes(pool: Pool, options: RouteOptions): Router {
         );
         featuresForTile = query.rows.flatMap(row => row.geojson === null ? [] : [{layer: row.layer, geometry: JSON.parse(row.geojson) as {type?: string; coordinates?: unknown; geometries?: never[]}}]);
       }
-      const png = encodePng(256, 256, rasterizeFeatures(featuresForTile, colors, bounds));
+      const png = encodePng(256, 256, rasterizeFeatures(featuresForTile, colors, bounds, 256, opacities));
       res.setHeader('Content-Type', 'image/png');
       res.setHeader('Cache-Control', 'private, max-age=30');
       res.send(png);
@@ -154,7 +161,7 @@ export function readRoutes(pool: Pool, options: RouteOptions): Router {
       const result = await pool.query<{ tile: Buffer | null }>(
         `SELECT ST_AsMVT(tile_rows, 'cadgit', 4096, 'geom') AS tile
            FROM (
-             SELECT items.oid, items.layer, o.body::jsonb ->> 'type' AS type,
+             SELECT items.oid, items.layer AS layer_key, o.body::jsonb ->> 'type' AS type,
                     ST_AsMVTGeom(world.geom, bounds.geom, 4096, 64, true) AS geom
                FROM unnest($1::text[], $2::text[], $3::text[]) AS items(oid, blob, layer)
                JOIN blob_geom g ON g.repo_id = $4 AND g.hash = items.blob

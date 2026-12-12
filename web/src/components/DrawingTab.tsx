@@ -85,10 +85,10 @@ export function DrawingTab({
   const [focus, setFocus] = useState<{oid: string; signal: number} | null>(null);
   const [layerFilter, setLayerFilter] = useState('');
   const [fitKey, setFitKey] = useState(0);
-  const [displayMode, setDisplayMode] = useState<'raster' | 'vector-tile'>('raster');
-  const [styleLayer, setStyleLayer] = useState('');
-  const [colorOverrides, setColorOverrides] = useState<Record<string, string>>(() => Object.fromEntries(Object.entries(readMapStyles(owner, repo.name).layers).map(([key, style]) => [key, style.color])));
-  const [opacityOverrides, setOpacityOverrides] = useState<Record<string, number>>(() => Object.fromEntries(Object.entries(readMapStyles(owner, repo.name).layers).map(([key, style]) => [key, style.opacity])));
+  const [showRasterTiles, setShowRasterTiles] = useState(true);
+  const [showVectorTiles, setShowVectorTiles] = useState(false);
+  const [colorOverrides] = useState<Record<string, string>>(() => Object.fromEntries(Object.entries(readMapStyles(owner, repo.name).mvtLayers).map(([key, style]) => [key, style.color])));
+  const [opacityOverrides] = useState<Record<string, number>>(() => Object.fromEntries(Object.entries(readMapStyles(owner, repo.name).mvtLayers).map(([key, style]) => [key, style.opacity])));
   const [mapStylePrefs] = useState(() => readMapStyles(owner, repo.name));
 
   // Đổi nhánh thì bỏ chọn/solo, hiện lại đủ layer, xóa lọc.
@@ -127,8 +127,8 @@ export function DrawingTab({
 
   const activeBasemap = basemapOn && georef !== null && wgsFeatures !== null;
   useEffect(() => {
-    if (!activeBasemap && displayMode === 'vector-tile') setDisplayMode('raster');
-  }, [activeBasemap, displayMode]);
+    if (!activeBasemap) { setShowVectorTiles(false); setShowRasterTiles(false); }
+  }, [activeBasemap]);
   const layers = useMemo(() => layersQuery.data ?? [], [layersQuery.data]);
   const features = useMemo(
     () => (activeBasemap ? wgsFeatures : (featuresQuery.data?.features ?? [])),
@@ -396,27 +396,8 @@ export function DrawingTab({
                     . Cần quyền maintain để thay đổi cấu hình này.
                   </Text>
                 )}
-                <label style={{display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 12}}>
-                  Render
-                  <select value={displayMode} onChange={event => setDisplayMode(event.target.value as typeof displayMode)}>
-                    <option value="raster" disabled={georef === null || !activeBasemap}>Raster tiles (PNG)</option>
-                    <option value="vector-tile" disabled={georef === null || !activeBasemap}>Vector tiles</option>
-                  </select>
-                </label>
-                {layers.length > 0 ? (
-                  <label style={{display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 12}}>
-                    Style
-                    <select value={styleLayer || layers[0]?.key || ''} onChange={event => setStyleLayer(event.target.value)}>
-                      {layers.map(layer => <option key={layer.key} value={layer.key}>{layer.name}</option>)}
-                    </select>
-                    <input
-                      aria-label="Layer color"
-                      type="color"
-                      value={colorOverrides[styleLayer || layers[0]?.key || ''] ?? '#3388ff'}
-                      onChange={event => setColorOverrides(previous => ({...previous, [styleLayer || layers[0]?.key || '']: event.target.value}))}
-                    />
-                  </label>
-                ) : null}
+                <label><input type="checkbox" checked={showRasterTiles} disabled={!activeBasemap} onChange={event => setShowRasterTiles(event.target.checked)} /> Raster tiles (PNG)</label>
+                <label><input type="checkbox" checked={showVectorTiles} disabled={!activeBasemap} onChange={event => setShowVectorTiles(event.target.checked)} /> Vector tiles (MVT)</label>
                 <Link href={`${window.location.protocol}//${window.location.hostname}:3100/viewer/${encodeURIComponent(owner)}/${encodeURIComponent(repo.name)}?ref=${encodeURIComponent(resolvedBranch)}`} target="_blank" rel="noreferrer">
                   Open map viewer
                 </Link>
@@ -455,13 +436,15 @@ export function DrawingTab({
                     basemapOn={activeBasemap}
                     georef={georef}
                     flaggedOids={flaggedOids}
-                    displayMode={displayMode}
+                    displayMode="vector"
+                    showRasterTiles={showRasterTiles}
+                    showVectorTiles={showVectorTiles}
                     colorOverrides={colorOverrides}
                     opacityOverrides={opacityOverrides}
                     simplifyTolerance={simplificationTolerance(mapStylePrefs.simplification)}
                     showLabels={mapStylePrefs.showLabels}
                     mvtUrl={activeBasemap ? `/api/v1/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo.name)}/tiles/{z}/{x}/{y}.mvt?ref=${encodeURIComponent(resolvedBranch)}` : undefined}
-                    rasterUrl={activeBasemap ? `/api/v1/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo.name)}/raster/{z}/{x}/{y}.png?ref=${encodeURIComponent(resolvedBranch)}&colors=${encodeURIComponent(JSON.stringify(colorOverrides))}` : undefined}
+                    rasterUrl={activeBasemap ? `/api/v1/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo.name)}/raster/{z}/{x}/{y}.png?ref=${encodeURIComponent(resolvedBranch)}&colors=${encodeURIComponent(JSON.stringify(Object.fromEntries(Object.entries(mapStylePrefs.rasterLayers).map(([key, value]) => [key, value.color]))))}&opacities=${encodeURIComponent(JSON.stringify(Object.fromEntries(Object.entries(mapStylePrefs.rasterLayers).map(([key, value]) => [key, value.opacity]))))}` : undefined}
                   />
                 )}
                 <Box

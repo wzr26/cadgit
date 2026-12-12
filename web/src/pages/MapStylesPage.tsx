@@ -27,11 +27,11 @@ export function MapStylesPage() {
       <Heading as="h2" sx={{fontSize: 2}}>Vector layers (MVT)</Heading>
       <Text sx={{display: 'block', color: 'fg.muted', mb: 3}}>Colours, labels, and simplification are applied in the browser on vector tiles.</Text>
       {layers.map(layer => {
-        const style = styles.layers[layer.key] ?? {color: '#3388ff', opacity: 1};
+        const style = styles.mvtLayers[layer.key] ?? {color: '#3388ff', opacity: 1};
         return <Box key={layer.key} sx={{display: 'grid', gridTemplateColumns: '1fr 100px 1fr', alignItems: 'center', gap: 3, py: 2, borderTop: 1, borderColor: 'border.muted'}}>
           <Text>{layer.name}</Text>
-          <input aria-label={`${layer.name} vector color`} type="color" value={style.color} onChange={event => setStyles(previous => ({...previous, layers: {...previous.layers, [layer.key]: {...style, color: event.target.value}}}))} />
-          <label>Opacity <input type="range" min="0" max="1" step="0.05" value={style.opacity} onChange={event => setStyles(previous => ({...previous, layers: {...previous.layers, [layer.key]: {...style, opacity: Number(event.target.value)}}}))} /> {Math.round(style.opacity * 100)}%</label>
+          <input aria-label={`${layer.name} vector color`} type="color" value={style.color} onChange={event => setStyles(previous => ({...previous, mvtLayers: {...previous.mvtLayers, [layer.key]: {...style, color: event.target.value}}}))} />
+          <label>Opacity <input type="range" min="0" max="1" step="0.05" value={style.opacity} onChange={event => setStyles(previous => ({...previous, mvtLayers: {...previous.mvtLayers, [layer.key]: {...style, opacity: Number(event.target.value)}}}))} /> {Math.round(style.opacity * 100)}%</label>
         </Box>;
       })}
       <label style={{display: 'block', marginTop: 16}}><input type="checkbox" checked={styles.showLabels} onChange={event => setStyles(previous => ({...previous, showLabels: event.target.checked}))} /> Show labels</label>
@@ -45,11 +45,11 @@ export function MapStylesPage() {
       <Heading as="h2" sx={{fontSize: 2}}>Raster layers (PNG)</Heading>
       <Text sx={{display: 'block', color: 'fg.muted', mb: 3}}>Colours, opacity, and simplification are applied server-side when PNG tiles are rendered.</Text>
       {layers.map(layer => {
-        const style = styles.layers[layer.key] ?? {color: '#3388ff', opacity: 1};
+        const style = styles.rasterLayers[layer.key] ?? {color: '#3388ff', opacity: 1};
         return <Box key={layer.key} sx={{display: 'grid', gridTemplateColumns: '1fr 100px 1fr', alignItems: 'center', gap: 3, py: 2, borderTop: 1, borderColor: 'border.muted'}}>
           <Text>{layer.name}</Text>
-          <input aria-label={`${layer.name} raster color`} type="color" value={style.color} onChange={event => setStyles(previous => ({...previous, layers: {...previous.layers, [layer.key]: {...style, color: event.target.value}}}))} />
-          <label>Opacity <input type="range" min="0" max="1" step="0.05" value={style.opacity} onChange={event => setStyles(previous => ({...previous, layers: {...previous.layers, [layer.key]: {...style, opacity: Number(event.target.value)}}}))} /> {Math.round(style.opacity * 100)}%</label>
+          <input aria-label={`${layer.name} raster color`} type="color" value={style.color} onChange={event => setStyles(previous => ({...previous, rasterLayers: {...previous.rasterLayers, [layer.key]: {...style, color: event.target.value}}}))} />
+          <label>Opacity <input type="range" min="0" max="1" step="0.05" value={style.opacity} onChange={event => setStyles(previous => ({...previous, rasterLayers: {...previous.rasterLayers, [layer.key]: {...style, opacity: Number(event.target.value)}}}))} /> {Math.round(style.opacity * 100)}%</label>
         </Box>;
       })}
       <label style={{display: 'block', marginTop: 12}}>Simplification (Douglas–Peucker) {' '}
